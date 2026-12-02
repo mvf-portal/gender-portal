@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://gender.m-vf.de/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://gender.m-vf.de/studie/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://gender.m-vf.de/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://gender.m-vf.de/studie/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://gender.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://gender.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://gender.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://gender.m-vf.de/studie/43117729/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://gender.m-vf.de/studie/43114349/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://gender.m-vf.de/studie/43114049/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://gender.m-vf.de/studie/43114028/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://gender.m-vf.de/studie/43112527/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://gender.m-vf.de/studie/42912409/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://gender.m-vf.de/studie/43109258/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://gender.m-vf.de/studie/43108081/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://gender.m-vf.de/studie/43099466/</loc><lastmod>2026-12-01</lastmod></url>
