@@ -2446,62 +2446,44 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "14. Dez. 2026, 05:23 Uhr";
+const SNAP_DATE = "15. Dez. 2026, 02:31 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Front Public Health", year:"2026", pmid:"43168935",
-    author:"Zhang R et al.", pubdate:"26.11.2026",
+    journal:"Horm Res Paediatr", year:"2026", pmid:"43171456",
+    author:"Diana P et al.", pubdate:"03.12.2026",
     added:"11.12.2026",
-    title:"Herzstillstand: Geschlechtsunterschiede in Reanimationserfolg während COVID-19",
-    sum:"Retrospektive Kohortenstudie zu geschlechtsspezifischen Unterschieden in der Rückführung der Spontanzirkulation (ROSC) bei Herzstillstand vor und während der COVID-19-Pandemie in China.",
-    result:"Frauen hatten präpandemisch deutlich niedrigere ROSC-Raten als Männer (1,4% vs. 7,5%, adjustierte OR 0,26, 95% KI 0,13–0,53). Während der Pandemie verbesserten sich die ROSC-Raten bei Frauen (3,5%), während sie bei Männern sanken (2,6%); die Interaktion Sex × Periode war statistisch signifikant (p=0,02). Persistente Disparitäten bei Laienreanimation und Defibrillator-Einsatz blieben bestehen, Frauen erhielten weiterhin weniger außerklinische Interventionen.",
-    transfer:"China-Daten, zeigt Versorgungsunterschiede (Laienreanimation) als Ursache, nicht nur Biologie; universelle Problematik"
+    title:"Körperzusammensetzung bei geschlechtsangleichender Behandlung hängt von Pubertätsstadium ab",
+    sum:"Retrospektive Studie an 201 trans Jugendlichen (139 trans Jungen, 62 trans Mädchen) unter 15 Jahren, die Pubertätsblockade erhielten; 127 erhielten später geschlechtsangleichende Hormontherapie. Fettmasse, Muskelmasse und Körperzusammensetzung wurden gemessen.",
+    result:"Bei trans Jungen in früher Pubertät (Tanner 2-3) stieg während Pubertätsblockade die Fettmasse (2,49 kg) ähnlich wie Muskelmasse (2,41 kg), während sie in fortgeschrittener Pubertät (Tanner 4-5) unterschiedlich stiegen (Fett 1,80 kg vs. Muskel 0,97 kg). Trans Jungen in früher Pubertät zeigten unter Hormontherapie stärkere Muskelzunahmen (6,28 kg) als die ältere Gruppe. Bei trans Mädchen war die größte Fettmassezunahme während Pubertätsblockade (4,27 kg), danach nur minimale Änderungen. Der biologische Effekt von Hormonbehandlung hängt ab vom vorherigen Pubertätsstadium – frühe Intervention ermöglicht größere Muskelmasse-Anpassung bei trans Jungen.",
+    transfer:"Britische Spezialistklinik mit detaillierter Körperzusammensetzungs-Messung; biologischer Unterschied demonstriert."
   },
   {
-    journal:"Med Oncol", year:"2026", pmid:"43153049",
-    author:"Marutha T et al.", pubdate:"08.12.2026",
-    added:"08.12.2026",
-    title:"Gebärmutterhalskrebs in Afrika: Biologische und soziale Faktoren erklären Versorgungslücken",
-    sum:"Narrative Synthese untersuchte, wie genetische Faktoren, Umweltbelastungen, Mikrobiom und soziale Strukturen Versorgungsunterschiede beim Gebärmutterhalskrebs in Subsahara-Afrika erklären.",
-    result:"Unterrepräsentation afrikanischer Kohorten in genomischen Studien begrenzt Präzisionsprävention. Lactobacillus-armes Mikrobiom (CST IV), HPV/HIV-Koinfektionen und Luftverschmutzung sind biologische Mittler. Screening-Barrieren liegen in Versorgungszugang, Impfquoten, Diagnostik-Verzögerungen und Radiotherapie-Vollendung – nicht primär in der Biologie.",
-    transfer:"Afrika; Fokus auf Zugangshindernisse, nicht auf Biologie – begrenzt übertragbar"
+    journal:"Int J STD AIDS", year:"2026", pmid:"42949522",
+    author:"Sotomayor C et al.", pubdate:"28.10.2026",
+    added:"28.10.2026",
+    title:"Sexualisierter Drogenkonsum mit extremen Risiken bei schwulen Männern und trans Frauen",
+    sum:"Querschnittsstudie mit zwei Befragungen in Andalusien (Dezember 2024 bis Mai 2025): eine an 148 Personen mit sexualisiertem Drogenkonsum, eine an 235 Fachleute in Prävention und Behandlung.",
+    result:"Von 148 Befragten mit sexualisiertem Drogenkonsum berichteten 65% eine vorangegangene STI. In der Chemsex-Untergruppe (n=110): 78% lange Sexepisoden, 64% &gt;25 Sexpartner jährlich, 95% kondomloses Sex. Unter 235 Fachleuten erhielten nur 40% Chemsex-spezifische Schulung, 94% berichteten unzureichende multidisziplinäre Koordination. Zu hohe risikoreiche Praktiken und unzureichende Fachkompetenz sprechen für strukturelle Versorgungslücken.",
+    transfer:"Spanische Versorgungsdaten aus EU-Land mit ähnlichem System; Zugangs- und Versorgungsproblem (Schulung, Koordination)."
   },
   {
-    journal:"PLoS One", year:"2026", pmid:"43138271",
-    author:"Nsengiyumva R et al.", pubdate:"04.12.2026",
-    added:"04.12.2026",
-    title:"Präkonzeptionelle Beratung verbessert Schwangerschaftsvorbereitung in Ruanda deutlich",
-    sum:"Quasi-experimentelle Studie in Ruanda testete, ob eine 45-minütige fokussierte Präkonzeptionsberatung die Schwangerschaftsvorbereitung von verheirateten Paaren verbessert.",
-    result:"Interventionsgruppe: Präparationswert stieg von 35,3 auf 58,3; Kontrollgruppe von 38,2 auf 41,7. Differenz-in-Differenzen-Effekt +19,5 Punkte (p&lt;0,001). Verbesserungen in Screening, Folsäure- und Tetanusimpfung, Konzeptionszeitpunkt und Lebensstiländerungen.",
-    transfer:"Ruanda, Subsahara-Afrika; Methodik und Versorgungslogik gering übertragbar auf Deutschland"
+    journal:"Autism", year:"2026", pmid:"42872383",
+    author:"Wu Z et al.", pubdate:"14.10.2026",
+    added:"14.10.2026",
+    title:"Strukturelle Benachteiligung erklärt 39% der Übersterblichkeit autistischer Erwachsener",
+    sum:"Kohortenstudie am UK Biobank mit 576 autistischen und 5.760 nicht-autistischen Erwachsenen (durchschnittlich 51,6 Jahre, 66,4% männlich), gematcht auf Alter, Geschlecht, Wohnort, Rasse und Bildung. Mediationsanalyse prüfte, ob Unterschiede in sozialen Determinanten (ökonomisch, Gesundheitszugang, Nachbarschaft, sozial) die erhöhte Mortalität und Erkrankungsrate erklären.",
+    result:"Autistische Erwachsene wiesen in fast allen Dimensionen schlechtere soziale Determinanten auf. Diese Disparitäten erklärten 39% des erhöhten Sterblichkeitsrisikos und 17-38% der erhöhten Risiken für kardiovaskuläre Erkrankung, Demenz, Hypertonie, Typ-2-Diabetes, Depression und Angststörung. Ökonomische Benachteiligung und soziale Isolierung zeigten die größten vermittelnden Effekte. Das Ergebnis zeigt, dass Zugangsprobleme und strukturelle Versorgungslücken, nicht biologische Unterschiede, einen Großteil der Gesundheitslücke erklären.",
+    transfer:"UK Biobank-Daten, europäisches System; Zugang und Strukturprobleme (Beschäftigung, Wohnen, Gesundheitszugang) demonstriert."
   },
   {
-    journal:"Front Endocrinol (Lausanne)", year:"2026", pmid:"43169074",
-    author:"Alonso N et al.", pubdate:"26.11.2026",
-    added:"11.12.2026",
-    title:"Gallensäuren und Demenzrisiko: Geschlechtsspezifische Unterschiede in Östereich entdeckt",
-    sum:"Österreichische Studie untersuchte, ob Gallensäuren im Blut mit Alzheimer-Demenz assoziiert sind und ob diese Assoziation bei Frauen und Männern unterschiedlich ausfällt.",
-    result:"Patienten mit Demenz hatten 2,2-fach höhere Gallensäure-Konzentrationen. Frauen ≤70 Jahren zeigten größere Effekte als Männer. Bestimmte Gallensäuren waren bei Frauen mit besserer Exekutivfunktion assoziiert (beta=0,33, p=0,003), bei Männern nicht. Die Assoziation mit Hirnvolumen war bei Frauen stärker.",
-    transfer:"Österreich, Routinedaten; Vergleichbar mit deutschem Versorgungssystem (DACH)"
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43163266",
-    author:"Nie J et al.", pubdate:"25.11.2026",
-    added:"10.12.2026",
-    title:"Alter bei Geburt in China: Späte Mütter haben mehr Komplikationen, aber bessere Langzeitergebnisse",
-    sum:"Chinesische Querschnittsstudie prüfte, ob höheres mütterliches Alter mit Schwangerschaftskomplikationen und langfristigen Mutter-Kind-Outcomes in ländlichen Gebieten assoziiert ist.",
-    result:"Frauen ≥35 Jahre vs. ≤24 Jahre: 3,42-fach höheres Frühgeburtsrisiko (95%-KI 1,10–10,57), 0,28-fach niedrigeres Risiko für ausschließliches Stillen (95%-KI 0,11–0,71). Frauen 30–34 Jahre: 1,93-fach höheres Kaiserschnittrisiko. Kein signifikanter Unterschied bei Geburtsgewicht, Säuglingswachstum, anthropometrischen Indikatoren oder mütterlicher psychischer Gesundheit.",
-    transfer:"China, ländliche Regionen; Strukturen gering vergleichbar mit Deutschland"
-  },
-  {
-    journal:"Int J Equity Health", year:"2026", pmid:"43161862",
-    author:"Wong IS et al.", pubdate:"19.09.2026",
-    added:"10.12.2026",
-    title:"Lebenserwartung in Kanada: Größere Lücke bei Frauen in ländlichen und armen Gebieten",
-    sum:"Kanadische Routinedatenanalyse beschrieb Trends in der Lebenserwartung nach Geschlecht, Urbanisierungsgrad und materiellem/sozialem Deprivationsindex von 2001–2023.",
-    result:"Lebenserwartung stieg insgesamt, divergierte aber nach Geschlecht und Region. Bei Männern: Unterschied ländlich vs. urban minimal; bei Frauen: 4–5 Jahre Unterschied, besonders in deprivierten Gebieten. 2021 wuchs die Lücke auf 2,6 Jahre (Männer) bzw. 5,6 Jahre (Frauen) durch COVID-19-Exzessmortalität.",
-    transfer:"Kanada, Vitale Statistik; Methodology übertragbar, aber kanadisches System unterscheidet sich von Deutschland"
+    journal:"BMC Geriatr", year:"2026", pmid:"43150047",
+    author:"Sabir Z et al.", pubdate:"16.09.2026",
+    added:"07.12.2026",
+    title:"Adipositas-Messungen unterscheiden sich geschlechtsspezifisch im hohen Alter",
+    sum:"Die Studie untersuchte an 387 älteren Pflegeheimbewohnern (65-101 Jahre, 220 Frauen, 167 Männer) aus Slowenien und Norwegen, ob konventionelle Adipositas-Schwellenwerte (BMI, Taillenumfang) im hohen Alter noch gleich gelten.",
+    result:"Mit steigendem Alter sank der BMI bei beiden Geschlechtern, aber die Fettmasse fiel bei Männern und der Taillenumfang bei Frauen. Die Korrelation zwischen BMI und Taillenumfang schwächte sich mit zunehmendem Alter ab. Zentrale Adipositas war häufiger als BMI-definierte Adipositas. Beide Adipositas-Indikatoren korrelierten mit erhöhten Nüchternglukosewerten, doch dokumentierte Typ-2-Diabetes war nur mit BMI-definierter Adipositas assoziiert. Dies deutet darauf hin, dass geschlechtsspezifische biologische Veränderungen in Körperzusammensetzung die Aussagekraft konventioneller Schwellenwerte im Alter reduzieren.",
+    transfer:"Europäische Daten (Skandinavien/Südosteuropa), vergleichbare Gesundheitssysteme; biologischer Unterschied in Körperzusammensetzung."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2512,7 +2494,7 @@ const RADAR_STAND = "14.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#gender";
 const RADAR_EIGENES = 8;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-03-10"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], [], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-03-10", "2027-02-03", "2027-02-03"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2526,10 +2508,10 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "14.12.2026";
+const NEWS_STAND = "15.12.2026";
 const NEWS = [
+  {titel:"Nationale Allianz für Frauengesundheit: IKK Südwest tritt bei", datum:"2026-12-14", url:"https://www.monitor-versorgungsforschung.de/news/nationale-allianz-fuer-frauengesundheit-ikk-suedwest-tritt-bei/"},
   {titel:"Erbliche Krebsrisiken und Liquid Biopsy: Med Uni Graz zur Männergesundheit", datum:"2026-11-03", url:"https://www.monitor-versorgungsforschung.de/news/erbliche-krebsrisiken-und-liquid-biopsy-med-uni-graz-zur-maennergesundheit/"},
-  {titel:"Versorgung von Frauen mit Seltenen Erkrankungen: Chiesi-Fachdialog", datum:"2026-10-26", url:"https://www.monitor-versorgungsforschung.de/news/versorgung-von-frauen-mit-seltenen-erkrankungen-chiesi-fachdialog/"},
 ];
 // === NEWS-BLOCK-ENDE ===
 

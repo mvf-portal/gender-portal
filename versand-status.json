@@ -1,42 +1,32 @@
 {
  "hub": "Knowledge-Hub Geschlechtersensible Medizin",
  "domain": "gender.m-vf.de",
- "datum": "2026-12-14",
+ "datum": "2026-12-15",
  "stand": "terminiert",
- "titel": "MVF Gender-Newsletter 14.12.2026",
- "betreff": "Neueste Studien - Geschlechtersensible Medizin – 12. Dezember 2026 bis 14. Dezember 2026",
- "anzahl": 14,
+ "titel": "MVF Gender-Newsletter 15.12.2026",
+ "betreff": "Neueste Studien - Geschlechtersensible Medizin – 15. Dezember 2026",
+ "anzahl": 4,
  "pmids": [
-  "43168935",
-  "43150194",
-  "43145318",
-  "43142606",
-  "43055765",
-  "42993243",
-  "42962472",
-  "42791115",
-  "43167922",
-  "43167421",
-  "43165798",
-  "43164743",
-  "43057279",
-  "43024064"
+  "43171456",
+  "43150047",
+  "42949522",
+  "42872383"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100558",
- "termin_utc": "2026-12-14T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100598",
+ "termin_utc": "2026-12-15T09:00:00+00:00",
  "empfaenger": 9,
- "listengroesse": 5841,
+ "listengroesse": 5843,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 158,
-  "pool": 34,
-  "gewaehlt": 1,
-  "neu": 1
+  "bekannt": 163,
+  "pool": 33,
+  "gewaehlt": 4,
+  "neu": 4
  },
  "rubriken": {
-  "news": "1c910e771914943f",
+  "news": "d084db5031176677",
   "radar": "b992ba06f3f3c32d"
  }
 }
