@@ -2446,9 +2446,27 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "16. Dez. 2026, 03:17 Uhr";
+const SNAP_DATE = "16. Dez. 2026, 05:23 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
+  {
+    journal:"Biol Sex Differ", year:"2026", pmid:"43173457",
+    author:"Kontogianni G et al.", pubdate:"22.09.2026",
+    added:"11.12.2026",
+    title:"Geschlecht bestimmt T-Zell-Umprogrammierung unter Checkpoint-Inhibitoren unterschiedlich",
+    sum:"Integrative Transkriptomanalyse von Tregs aus Blutproben von Patienten mit Melanom unter anti-PD-1-Therapie und Patienten mit Autoimmunerkrankungen wurde durchgeführt, um geschlechtsspezifische Unterschiede im Treg-Remodeling zu untersuchen.",
+    result:"Weibliche Tregs zeigten bei Autoimmunerkrankungen umfassenderes Transkriptions-Remodeling mit Anreicherung von Regulierungs-, Entzündungs- und Stoffwechselprozessen, während männliche Tregs restriktiveres Remodeling aufwiesen. Bei immunverwandten Nebenwirkungen (irAEs) zeigte sich ein anderes Muster geschlechtsspezifischer Treg-Adaptation. Obwohl beide Zustände gemeinsame biologische Prozesse teilten, unterschieden sich Grad, Richtung und Organisation der transkriptionellen Reaktionen wesentlich zwischen den Geschlechtern. Dies zeigt, dass biologisches Geschlecht Treg-Anpassung krankheitsspezifisch formt, nicht durch einen einheitlichen Regulationsmechanismus.",
+    transfer:"Mehrländige Studie (Griechenland, Frankreich, Deutschland, Kanada) – biologischer Mechanismus unabhängig von Versorgungssystem"
+  },
+  {
+    journal:"Aten Primaria", year:"2026", pmid:"43160942",
+    author:"González Fernández C et al.", pubdate:"Nov. 2026",
+    added:"09.12.2026",
+    title:"Prävention bei Frauen: Blutgerinnselscreening vor Kontrazeption nicht empfohlen",
+    sum:"PAPPS-Leitlinienupdate 2026 zu Präventionsmaßnahmen in der primären Versorgung für Frauen – von der Schwangerschaft über Kontrazeption bis Menopause.",
+    result:"Die Richtlinie empfiehlt gegen Thrombophilie- oder Dyslipidämie-Screening vor Kontrazeptiva-Verschreibung, warnt vor Medikalisierung der Menopause und lehnt routinemäßige Knochendichtemessung bei Frauen unter 60 Jahren ab. Therapeutische Indikationen für Osteoporose werden an Frakturrisiko (FRAX) und Z-Score gekoppelt, nicht an T-Score. Dies zeigt explizit, wo Geschlecht die Behandlung verändert – durch evidenzbasierte Deprescribing statt durch biologische oder Zugangsunterschiede.",
+    transfer:"Spanien/Europa – direkter Bezug zu AWMF-Leitlinien, mediterranes Versicherungssystem vergleichbar"
+  },
   {
     journal:"PLoS One", year:"2026", pmid:"43159424",
     author:"Cannas Aghedu F et al.", pubdate:"09.12.2026",
@@ -2468,15 +2486,6 @@ const STUDIES = [
     transfer:"USA – zeigt Zugangs- und Versorgungsbarrieren, bedingt übertragbar auf strukturelle Fragen"
   },
   {
-    journal:"Aten Primaria", year:"2026", pmid:"43160942",
-    author:"González Fernández C et al.", pubdate:"Nov. 2026",
-    added:"09.12.2026",
-    title:"Prävention bei Frauen: Blutgerinnselscreening vor Kontrazeption nicht empfohlen",
-    sum:"PAPPS-Leitlinienupdate 2026 zu Präventionsmaßnahmen in der primären Versorgung für Frauen – von der Schwangerschaft über Kontrazeption bis Menopause.",
-    result:"Die Richtlinie empfiehlt gegen Thrombophilie- oder Dyslipidämie-Screening vor Kontrazeptiva-Verschreibung, warnt vor Medikalisierung der Menopause und lehnt routinemäßige Knochendichtemessung bei Frauen unter 60 Jahren ab. Therapeutische Indikationen für Osteoporose werden an Frakturrisiko (FRAX) und Z-Score gekoppelt, nicht an T-Score. Dies zeigt explizit, wo Geschlecht die Behandlung verändert – durch evidenzbasierte Deprescribing statt durch biologische oder Zugangsunterschiede.",
-    transfer:"Spanien/Europa – direkter Bezug zu AWMF-Leitlinien, mediterranes Versicherungssystem vergleichbar"
-  },
-  {
     journal:"Bundesgesundheitsblatt Gesundheitsforschung Gesundheitsschutz", year:"2026", pmid:"42961471",
     author:"Aluttis C et al.", pubdate:"30.10.2026",
     added:"30.10.2026",
@@ -2486,13 +2495,13 @@ const STUDIES = [
     transfer:"Deutschland – nationale Daten und Gesundheitssystem, direkter Policy-Bezug zur Versorgungspraxis"
   },
   {
-    journal:"Biol Sex Differ", year:"2026", pmid:"43173457",
-    author:"Kontogianni G et al.", pubdate:"22.09.2026",
-    added:"11.12.2026",
-    title:"Geschlecht bestimmt T-Zell-Umprogrammierung unter Checkpoint-Inhibitoren unterschiedlich",
-    sum:"Integrative Transkriptomanalyse von Tregs aus Blutproben von Patienten mit Melanom unter anti-PD-1-Therapie und Patienten mit Autoimmunerkrankungen wurde durchgeführt, um geschlechtsspezifische Unterschiede im Treg-Remodeling zu untersuchen.",
-    result:"Weibliche Tregs zeigten bei Autoimmunerkrankungen umfassenderes Transkriptions-Remodeling mit Anreicherung von Regulierungs-, Entzündungs- und Stoffwechselprozessen, während männliche Tregs restriktiveres Remodeling aufwiesen. Bei immunverwandten Nebenwirkungen (irAEs) zeigte sich ein anderes Muster geschlechtsspezifischer Treg-Adaptation. Obwohl beide Zustände gemeinsame biologische Prozesse teilten, unterschieden sich Grad, Richtung und Organisation der transkriptionellen Reaktionen wesentlich zwischen den Geschlechtern. Dies zeigt, dass biologisches Geschlecht Treg-Anpassung krankheitsspezifisch formt, nicht durch einen einheitlichen Regulationsmechanismus.",
-    transfer:"Mehrländige Studie (Griechenland, Frankreich, Deutschland, Kanada) – biologischer Mechanismus unabhängig von Versorgungssystem"
+    journal:"Health Aff (Millwood)", year:"2026", pmid:"43148094",
+    author:"Becker T et al.", pubdate:"Dez. 2026",
+    added:"07.12.2026",
+    title:"Geschlechtsidentität in Routinedaten: Kaliforniens Infrastruktur für Trans-Versorgung",
+    sum:"Analyse der kalifornischen Dateninfrastruktur für Geschlechtsidentität in Vitalstatistiken, Bevölkerungsumfragen und Verwaltungsdaten zur Sichtbarmachung von Erfahrungen trans- und genderexpansiver Menschen im Gesundheitssystem.",
+    result:"Kalifornien hat durch Gesetze, die auch private Datenträger verpflichten, standardisierte Erhebungen durchzusetzen und Datenschutz zu stärken, eine robuste Dateninfrastruktur entwickelt, die bundesweite Desinvestitionen in Geschlechtsidentitätsmessungen trotz widriger politischer Lage kompensiert.",
+    transfer:"Modell für Deutschland: Gesetzliche Mandate für Geschlechtsidentitätsdaten in allen Sektoren notwendig."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2507,7 +2516,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "15.12.2026";
+const ZUL_STAND = "16.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
