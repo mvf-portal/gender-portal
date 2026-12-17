@@ -2446,9 +2446,18 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "17. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "17. Dez. 2026, 05:23 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
+  {
+    journal:"BMC Public Health", year:"2026", pmid:"43161589",
+    author:"Sindiani M et al.", pubdate:"21.09.2026",
+    added:"09.12.2026",
+    title:"Angststörung bei weiblichen Studierenden unter Konfliktstress höher: Bewegung wirkt, Coping-Muster differierten",
+    sum:"Querschnittstudie mit 309 israelischen Universitätsstudierenden (19–46 Jahre) während bewaffneten Konflikts 2025 zu Zusammenhang zwischen Bewegung, Bewältigungsstrategien und Angststörung.",
+    result:"Frauen berichteten höhere Angstwerte und stärkere emotion-fokussierte Bewältigung als Männer (d=0,43). Höhere Bewegungsintensität war mit niedrigerer Angst assoziiert; vermeidende Bewältigung zeigte stärkste Angst-Assoziation (η²=0,149). Geschlechtsgefälle lag in unterschiedlichen Bewältigungsmustern begründet.",
+    transfer:"Israel; soziodemografisch und kulturell spezifisch, aber Mechanismus (Stress-Coping) relevant."
+  },
   {
     journal:"J Indian Soc Pedod Prev Dent", year:"2026", pmid:"43153300",
     author:"Borawake M et al.", pubdate:"01.11.2026",
@@ -2459,13 +2468,13 @@ const STUDIES = [
     transfer:"Indien; biologischer Unterschied in Reife mit Folgen für Timing orthodontischer Eingriffe."
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43128768",
-    author:"Asadollahi A et al.", pubdate:"18.11.2026",
-    added:"03.12.2026",
-    title:"HIV-Überleben bei älteren Iranern: Geschlechtsunterschiede und sozioökonomische Faktoren",
-    sum:"Nationale Querschnittstudie mit 3.156 HIV-Patienten mittleren und höheren Alters aus dem iranischen HIV-Register zu Faktoren für Überlebensstatus.",
-    result:"Männer zeigten höhere Überlebensraten als Frauen (57,3% vs. 44,1%). Der Human Development Index war negativ mit Überleben assoziiert (β=−0,132, p&lt;0,001), ebenso fortgeschrittenes HIV-Stadium (β=−0,08, p&lt;0,001). Das Geschlechtsgefälle war teils durch Zugangsungleichheit zu Versorgung vermittelt.",
-    transfer:"Iran; Zeigt Interaktion von biologischen Faktoren (CD4) und Zugang zur Therapie."
+    journal:"Ann Behav Med", year:"2026", pmid:"43147685",
+    author:"London-Nadeau K et al.", pubdate:"07.01.2026",
+    added:"07.12.2026",
+    title:"Cannabisgebrauch bei sexuell und geschlechtsdiversen Erwachsenen: Wahrgenommener Stress statt Diskriminierung",
+    sum:"Querschnittstudie mit 631 US-amerikanischen jungen Erwachsenen (18–25 Jahre, 42,7% SGD) zur Rolle multidimensionaler Stressmechanismen beim Übergang von SGD-Identität zu Cannabiskonsum.",
+    result:"SGD-Identität war mit Cannabiskonsum assoziiert, aber nur durch wahrgenommenen Stress, nicht durch intersektionale Diskriminierung oder aktuelle Stressereignisse (wenn für frühe Adversität kontrolliert). Das deutet auf Internalisierung statt externe Exposition als Schlüsselmechanismus hin.",
+    transfer:"USA; Mechanismus der Stressverarbeitung ist kulturübergreifend, aber Versorgungsangebot zu Stressabbau fehlt in Deutschland."
   },
   {
     journal:"Nutr Res", year:"2026", pmid:"43131969",
@@ -2477,37 +2486,37 @@ const STUDIES = [
     transfer:"Südkorea, vergleichbare Altersstruktur; Biologische Unterschiede, nicht Zugangsungleichheit."
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43161589",
-    author:"Sindiani M et al.", pubdate:"21.09.2026",
-    added:"09.12.2026",
-    title:"Angststörung bei weiblichen Studierenden unter Konfliktstress höher: Bewegung wirkt, Coping-Muster differierten",
-    sum:"Querschnittstudie mit 309 israelischen Universitätsstudierenden (19–46 Jahre) während bewaffneten Konflikts 2025 zu Zusammenhang zwischen Bewegung, Bewältigungsstrategien und Angststörung.",
-    result:"Frauen berichteten höhere Angstwerte und stärkere emotion-fokussierte Bewältigung als Männer (d=0,43). Höhere Bewegungsintensität war mit niedrigerer Angst assoziiert; vermeidende Bewältigung zeigte stärkste Angst-Assoziation (η²=0,149). Geschlechtsgefälle lag in unterschiedlichen Bewältigungsmustern begründet.",
-    transfer:"Israel; soziodemografisch und kulturell spezifisch, aber Mechanismus (Stress-Coping) relevant."
+    journal:"Front Public Health", year:"2026", pmid:"43128768",
+    author:"Asadollahi A et al.", pubdate:"18.11.2026",
+    added:"03.12.2026",
+    title:"HIV-Überleben bei älteren Iranern: Geschlechtsunterschiede und sozioökonomische Faktoren",
+    sum:"Nationale Querschnittstudie mit 3.156 HIV-Patienten mittleren und höheren Alters aus dem iranischen HIV-Register zu Faktoren für Überlebensstatus.",
+    result:"Männer zeigten höhere Überlebensraten als Frauen (57,3% vs. 44,1%). Der Human Development Index war negativ mit Überleben assoziiert (β=−0,132, p&lt;0,001), ebenso fortgeschrittenes HIV-Stadium (β=−0,08, p&lt;0,001). Das Geschlechtsgefälle war teils durch Zugangsungleichheit zu Versorgung vermittelt.",
+    transfer:"Iran; Zeigt Interaktion von biologischen Faktoren (CD4) und Zugang zur Therapie."
   },
   {
-    journal:"Ann Behav Med", year:"2026", pmid:"43147685",
-    author:"London-Nadeau K et al.", pubdate:"07.01.2026",
-    added:"07.12.2026",
-    title:"Cannabisgebrauch bei sexuell und geschlechtsdiversen Erwachsenen: Wahrgenommener Stress statt Diskriminierung",
-    sum:"Querschnittstudie mit 631 US-amerikanischen jungen Erwachsenen (18–25 Jahre, 42,7% SGD) zur Rolle multidimensionaler Stressmechanismen beim Übergang von SGD-Identität zu Cannabiskonsum.",
-    result:"SGD-Identität war mit Cannabiskonsum assoziiert, aber nur durch wahrgenommenen Stress, nicht durch intersektionale Diskriminierung oder aktuelle Stressereignisse (wenn für frühe Adversität kontrolliert). Das deutet auf Internalisierung statt externe Exposition als Schlüsselmechanismus hin.",
-    transfer:"USA; Mechanismus der Stressverarbeitung ist kulturübergreifend, aber Versorgungsangebot zu Stressabbau fehlt in Deutschland."
+    journal:"BMC Public Health", year:"2026", pmid:"43127355",
+    author:"Kabdwal NC et al.", pubdate:"18.08.2026",
+    added:"02.12.2026",
+    title:"Unterernährung bei indischen Kindern: Mütterliche Bildung erklärt ein Drittel der Geschlechterunterschiede",
+    sum:"Regressionsbasierte Dekompositionsanalyse der Konzentrations-Indizes für Stunting, Untergewicht und Auszehrung bei unter-fünfjährigen Kindern aus indischen Routinedaten (NFHS-5, 2019–2021).",
+    result:"Stunting-Konzentrations-Index: -0,126; Untergewicht: -0,138; Auszehrung: -0,064 (höhere Last in unteren Sozialschichten). Mütterliche Bildung erklärte 11,77% der Stunting-, 8,78% der Auszehrungs- und 11,78% der Untergewichts-Ungleichheit. Sozioökonomischer Status insgesamt 31–37% der Ungleichheit. Städtische Kinder aus niedrigsten Quintilen zeigten höhere Ungleichheit als ländliche.",
+    transfer:"Indien, National Family Health Survey mit geschlechtergetrennten Daten; Vergleichbarkeit zu deutschen Datenlagen begrenzt."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "14.12.2026";
+const RADAR_STAND = "17.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#gender";
 const RADAR_EIGENES = 8;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], [], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-03-10", "2027-02-03", "2027-02-03"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31", "2027-01-07"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-29", "2027-01-25", "2027-01-11", "2027-01-07"], ["2027-01-14"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-07", "2027-01-08", "2027-01-08", "2027-01-08"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-02-10", "2027-03-05"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "16.12.2026";
+const ZUL_STAND = "17.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
