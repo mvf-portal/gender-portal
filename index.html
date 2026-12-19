@@ -2446,7 +2446,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "19. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "19. Dez. 2026, 05:24 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2460,6 +2460,16 @@ const STUDIES = [
     transfer:"USA, strukturelle Unterschiede; der Mangel an kompetenten Fachpersonen ist aber auch in Deutschland relevant – Schulungsbedarf ist benannt."
   },
   {
+    journal:"BMC Anesthesiol", year:"2026", pmid:"43206761",
+    author:"Quintero OL et al.", pubdate:"15.09.2026",
+    added:"17.12.2026", doi:"10.1186/s12871-026-04216-w",
+    pubtype:["Journal Article", "Systematic Review"], errata:[],
+    title:"Anästhesie: Frauen haben höhere postoperative Schmerzen, Nausea und Bewusstsein",
+    sum:"Systematische Übersicht (15 Studien, 2019–2024) zu Geschlechtsunterschieden in Anästhesiepharmakokinetik, Nebenwirkungen und perioperativen Ergebnissen.",
+    result:"Frauen benötigten höhere Analgetikadosen, berichteten intensivere postoperative Schmerzen und höhere Inzidenz Übelkeit. Frauen zeigten höheres Risiko für intraoperatives Awareness (Bewusstsein unter Narkose). Unterschiede verknüpft mit Alter, chronischen Schmerzen und hormonellem Status – biologische Faktoren, nicht nur Zugang.",
+    transfer:"Deutschland, vergleichbare operative Versorgung, Dosierungsanpasssung ist umzusetzen, keine Datenlücke."
+  },
+  {
     journal:"Eur Respir Rev", year:"2026", pmid:"43198980",
     author:"Machado A et al.", pubdate:"16.12.2026",
     added:"16.12.2026", doi:"10.1183/16000617.0235-2026",
@@ -2468,16 +2478,6 @@ const STUDIES = [
     sum:"Scoping Review (108 Studien) zu geschlechtsspezifischen Unterschieden bei invasiver Beatmung in der Intensivmedizin und chronischer Heimbeatmung sowie PAP-Therapie bei Schlafapnoe.",
     result:"In akuter Ateminsuffizienz erhielten Frauen seltener invasive Beatmung; bei ARDS (acute respiratory distress syndrome) weniger lungenprotektive Einstellungen. Bei chronischer Heimbeatmung waren Männer häufiger versorgt (besonders bei ALS, Adipositas-Hypoventilationssyndrom). Adhärenz und Langzeitergebnisse heterogen, formale Geschlechtsanalyse in wenigen Studien.",
     transfer:"Europa-Daten, vergleichbare ITS-Versorgung; Zugangsunterschiede sind dokumentiert, Ursachenfrage offen."
-  },
-  {
-    journal:"J Neurol Neurosurg Psychiatry", year:"2026", pmid:"42951357",
-    author:"Hallab A et al.", pubdate:"14.12.2026",
-    added:"28.10.2026", doi:"10.1136/jnnp-2025-336882",
-    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis"], errata:[],
-    title:"Funktionelle Anfälle: Frauen berichten doppelt so viele Suizidversuche",
-    sum:"Systematische Übersicht mit Metaanalyse von 80 Studien (65 auswertbar, 9.650 Personen) zu Mortalität, Suizidalität und Selbstverletzung bei Patienten mit funktionellen Anfällen.",
-    result:"23% Prävalenz früherer Suizidversuche, 26% Suizidideen, 22% Selbstverletzung. Frauen berichteten signifikant mehr Suizidversuche als Männer (OR 2,19; 95% KI 1,01–4,73). Patienten mit nur funktionellen Anfällen offenbarten dreifach höhere Suizidversuchsraten als solche mit nur Epilepsie (OR 3,07).",
-    transfer:"Internationale Daten, geschlechtergetrennte Analyse, Screening-Empfehlung unabhängig von Versicherungssystem."
   },
   {
     journal:"Respiration", year:"2026", pmid:"43194621",
@@ -2490,14 +2490,24 @@ const STUDIES = [
     transfer:"Dänemark, vergleichbares europäisches Gesundheitssystem, Routinelaborwerte verfügbar; übertragbar auf deutsches Screening."
   },
   {
-    journal:"BMC Anesthesiol", year:"2026", pmid:"43206761",
-    author:"Quintero OL et al.", pubdate:"15.09.2026",
-    added:"17.12.2026", doi:"10.1186/s12871-026-04216-w",
-    pubtype:["Journal Article", "Systematic Review"], errata:[],
-    title:"Anästhesie: Frauen haben höhere postoperative Schmerzen, Nausea und Bewusstsein",
-    sum:"Systematische Übersicht (15 Studien, 2019–2024) zu Geschlechtsunterschieden in Anästhesiepharmakokinetik, Nebenwirkungen und perioperativen Ergebnissen.",
-    result:"Frauen benötigten höhere Analgetikadosen, berichteten intensivere postoperative Schmerzen und höhere Inzidenz Übelkeit. Frauen zeigten höheres Risiko für intraoperatives Awareness (Bewusstsein unter Narkose). Unterschiede verknüpft mit Alter, chronischen Schmerzen und hormonellem Status – biologische Faktoren, nicht nur Zugang.",
-    transfer:"Deutschland, vergleichbare operative Versorgung, Dosierungsanpasssung ist umzusetzen, keine Datenlücke."
+    journal:"J Neurol Neurosurg Psychiatry", year:"2026", pmid:"42951357",
+    author:"Hallab A et al.", pubdate:"14.12.2026",
+    added:"28.10.2026", doi:"10.1136/jnnp-2025-336882",
+    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis"], errata:[],
+    title:"Funktionelle Anfälle: Frauen berichten doppelt so viele Suizidversuche",
+    sum:"Systematische Übersicht mit Metaanalyse von 80 Studien (65 auswertbar, 9.650 Personen) zu Mortalität, Suizidalität und Selbstverletzung bei Patienten mit funktionellen Anfällen.",
+    result:"23% Prävalenz früherer Suizidversuche, 26% Suizidideen, 22% Selbstverletzung. Frauen berichteten signifikant mehr Suizidversuche als Männer (OR 2,19; 95% KI 1,01–4,73). Patienten mit nur funktionellen Anfällen offenbarten dreifach höhere Suizidversuchsraten als solche mit nur Epilepsie (OR 3,07).",
+    transfer:"Internationale Daten, geschlechtergetrennte Analyse, Screening-Empfehlung unabhängig von Versicherungssystem."
+  },
+  {
+    journal:"Saudi Med J", year:"2026", pmid:"43208641",
+    author:"Arishi AM et al.", pubdate:"24.11.2026",
+    added:"18.12.2026", doi:"10.15537/1658-3175.8873",
+    pubtype:["Journal Article"], errata:[],
+    title:"Herztransplantation: Frauen und Männer zeigen gleiche Langzeitüberlebensraten",
+    sum:"Retrospektive Kohortenstudie von 225 Herztransplantierten (22% Frauen) mit Vergleich der Überlebenschancen über ein Jahrzehnt mittels Propensity-Score-Matching und IPTW-Analysen.",
+    result:"Unadjustiert zeigte sich kein signifikanter Geschlechtsunterschied in der medianen Überlebenszeit (13,6 vs. 11,9 Jahre; p = 0,863). Weder die IPTW- noch die multivariable Cox-Regression ergaben einen signifikanten Sex-Mortalitäts-Zusammenhang (HR = 0,87 bzw. 0,81). BMI war der stärkste Mortalitätsprädiktor (HR pro 10 kg/m²: 2,01). Das Ergebnis zeigt, dass die Geschlechtsungleichheit in Herztranskriptionen – lange als Nachteil für Frauen dokumentiert – unter Berücksichtigung von Basischarak­teristika verschwindet.",
+    transfer:"Saudi-Arabien, Daten aus spezialisiertem Zentrum; gilt eher als Fallbericht als systematische Analyse deutscher Versorgung"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2512,7 +2522,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "18.12.2026";
+const ZUL_STAND = "19.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;

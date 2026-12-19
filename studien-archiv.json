@@ -18,6 +18,24 @@
   "aufgenommen": "2026-12-19"
  },
  {
+  "pmid": "43208641",
+  "journal": "Saudi Med J",
+  "year": "2026",
+  "author": "Arishi AM et al.",
+  "pubdate": "24.11.2026",
+  "added": "18.12.2026",
+  "doi": "10.15537/1658-3175.8873",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Saudi-Arabien, Daten aus spezialisiertem Zentrum; gilt eher als Fallbericht als systematische Analyse deutscher Versorgung",
+  "title": "Herztransplantation: Frauen und Männer zeigen gleiche Langzeitüberlebensraten",
+  "sum": "Retrospektive Kohortenstudie von 225 Herztransplantierten (22% Frauen) mit Vergleich der Überlebenschancen über ein Jahrzehnt mittels Propensity-Score-Matching und IPTW-Analysen.",
+  "result": "Unadjustiert zeigte sich kein signifikanter Geschlechtsunterschied in der medianen Überlebenszeit (13,6 vs. 11,9 Jahre; p = 0,863). Weder die IPTW- noch die multivariable Cox-Regression ergaben einen signifikanten Sex-Mortalitäts-Zusammenhang (HR = 0,87 bzw. 0,81). BMI war der stärkste Mortalitätsprädiktor (HR pro 10 kg/m²: 2,01). Das Ergebnis zeigt, dass die Geschlechtsungleichheit in Herztranskriptionen – lange als Nachteil für Frauen dokumentiert – unter Berücksichtigung von Basischarak­teristika verschwindet.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43206761",
   "journal": "BMC Anesthesiol",
   "year": "2026",
