@@ -1,5 +1,100 @@
 [
  {
+  "pmid": "43211143",
+  "journal": "Womens Health (Lond)",
+  "year": "2026",
+  "author": "Carroll Coleman D et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1177/17455057261514003",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, strukturelle Unterschiede; der Mangel an kompetenten Fachpersonen ist aber auch in Deutschland relevant – Schulungsbedarf ist benannt.",
+  "title": "Sexuelle Gesundheit: LBQ-Mädchen lernen von Peers und Medien, nicht von Fachpersonen",
+  "sum": "Qualitative Studie (36 Interviews, 14–20 Jahre, USA) zu Informationsquellen über Sexualität und Prävention bei lesbischen, bisexuellen und queeren Mädchen.",
+  "result": "Teilnehmende lernten hauptsächlich von Peers und Online-Medien; Eltern, Schulen und Ärzte waren oft wirkungslos (mangelnde Kompetenz, Unbehagen, nicht-inklusive Programme). Stark geäußerter Wunsch nach inklusiven, kompetenten Lehrern, Schulkrankenpflegern und Fachleuten. Befund zeigt Versorgungslücke: LBQ-Jugendliche suchen sich Quelle selbst, weil Fachsystem versagt.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43206761",
+  "journal": "BMC Anesthesiol",
+  "year": "2026",
+  "author": "Quintero OL et al.",
+  "pubdate": "15.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12871-026-04216-w",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, vergleichbare operative Versorgung, Dosierungsanpasssung ist umzusetzen, keine Datenlücke.",
+  "title": "Anästhesie: Frauen haben höhere postoperative Schmerzen, Nausea und Bewusstsein",
+  "sum": "Systematische Übersicht (15 Studien, 2019–2024) zu Geschlechtsunterschieden in Anästhesiepharmakokinetik, Nebenwirkungen und perioperativen Ergebnissen.",
+  "result": "Frauen benötigten höhere Analgetikadosen, berichteten intensivere postoperative Schmerzen und höhere Inzidenz Übelkeit. Frauen zeigten höheres Risiko für intraoperatives Awareness (Bewusstsein unter Narkose). Unterschiede verknüpft mit Alter, chronischen Schmerzen und hormonellem Status – biologische Faktoren, nicht nur Zugang.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43198980",
+  "journal": "Eur Respir Rev",
+  "year": "2026",
+  "author": "Machado A et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1183/16000617.0235-2026",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review",
+   "Comment"
+  ],
+  "errata": [],
+  "transfer": "Europa-Daten, vergleichbare ITS-Versorgung; Zugangsunterschiede sind dokumentiert, Ursachenfrage offen.",
+  "title": "Beatmung: Frauen erhalten weniger maschinelle Unterstützung in der Intensivmedizin",
+  "sum": "Scoping Review (108 Studien) zu geschlechtsspezifischen Unterschieden bei invasiver Beatmung in der Intensivmedizin und chronischer Heimbeatmung sowie PAP-Therapie bei Schlafapnoe.",
+  "result": "In akuter Ateminsuffizienz erhielten Frauen seltener invasive Beatmung; bei ARDS (acute respiratory distress syndrome) weniger lungenprotektive Einstellungen. Bei chronischer Heimbeatmung waren Männer häufiger versorgt (besonders bei ALS, Adipositas-Hypoventilationssyndrom). Adhärenz und Langzeitergebnisse heterogen, formale Geschlechtsanalyse in wenigen Studien.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43194621",
+  "journal": "Respiration",
+  "year": "2026",
+  "author": "Fernández Montejo MDP et al.",
+  "pubdate": "05.11.2026",
+  "added": "16.12.2026",
+  "doi": "10.1159/000551648",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänemark, vergleichbares europäisches Gesundheitssystem, Routinelaborwerte verfügbar; übertragbar auf deutsches Screening.",
+  "title": "Lungenkrebsscreening: Unterschiedliche Inflammationsmarker bei Frauen und Männern",
+  "sum": "Dänische Kohortenstudie mit 10.887 Personen, die prüfte, welche Blut-Inflammationsmarker das Lungenkrebsrisiko vorhersagen und ob die Assoziation geschlechtsspezifisch ist.",
+  "result": "58 Lungenkrebsfälle (0,53%). Bei Männern waren Neutrophil-Lymphozyten-Verhältnis und Systemic Immune Inflammatory Index stärker mit Lungenkrebsrisiko assoziiert; bei Frauen das C-reaktive Protein zu Albumin-Verhältnis. Unterschiedliche biologische Inflammationsmuster könnten erklären, warum aktuelle Screeningkriterien (Alter, Rauchanamnese) Frauen unterrepräsentiert.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "42951357",
+  "journal": "J Neurol Neurosurg Psychiatry",
+  "year": "2026",
+  "author": "Hallab A et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.10.2026",
+  "doi": "10.1136/jnnp-2025-336882",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Internationale Daten, geschlechtergetrennte Analyse, Screening-Empfehlung unabhängig von Versicherungssystem.",
+  "title": "Funktionelle Anfälle: Frauen berichten doppelt so viele Suizidversuche",
+  "sum": "Systematische Übersicht mit Metaanalyse von 80 Studien (65 auswertbar, 9.650 Personen) zu Mortalität, Suizidalität und Selbstverletzung bei Patienten mit funktionellen Anfällen.",
+  "result": "23% Prävalenz früherer Suizidversuche, 26% Suizidideen, 22% Selbstverletzung. Frauen berichteten signifikant mehr Suizidversuche als Männer (OR 2,19; 95% KI 1,01–4,73). Patienten mit nur funktionellen Anfällen offenbarten dreifach höhere Suizidversuchsraten als solche mit nur Epilepsie (OR 3,07).",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43181613",
   "journal": "J Orthop Traumatol",
   "year": "2026",
