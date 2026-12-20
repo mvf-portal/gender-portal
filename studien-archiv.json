@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43207167",
+  "journal": "Wound Repair Regen",
+  "year": "2026",
+  "author": "Sanaka KO et al.",
+  "pubdate": "Nov. 2026",
+  "added": "18.12.2026",
+  "doi": "10.1111/wrr.70252",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten; Befund biologisch erklärt (Unterschiede in Infektionen/Gangrän), nicht durch Versorgung, daher begrenzt übertragbar.",
+  "title": "Diabetisches Fußgeschwür: Frauen haben höheres Amputationsrisiko pro Läsion",
+  "sum": "Analyse von 2.587.899 stationären Aufnahmen mit diabetischem Fußgeschwür (2016–2022) aus US-Routinedaten, um Geschlechtsunterschiede in Amputationsrisiko und begleitenden Faktoren zu untersuchen.",
+  "result": "Fußgeschwüre waren bei Männern häufiger kodiert (7,1 % vs. 3,8 % unter Diabetespatienten); Männer hatten höhere absolute Amputationsraten (5,40 % vs. 4,09 %). Dennoch zeigte sich eine stärkere relative Assoziation zwischen Fußgeschwür und Amputation bei Frauen (aOR 1,58, 95%-KI 1,52–1,65). Nach Adjustment hatten Frauen niedrigere Amputationsodds (aOR 0,73, 95%-KI 0,71–0,75), nicht wegen besserer Prognose, sondern weil biologische Risikofaktoren (Osteomyelitis, Gangrän) bei Männern stärker waren.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43202791",
+  "journal": "Indian J Public Health",
+  "year": "2026",
+  "author": "Sukhsohale N et al.",
+  "pubdate": "01.10.2026",
+  "added": "17.12.2026",
+  "doi": "10.4103/ijph.ijph_669_24",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien; Zugangsbarrieren durch Diskriminierung zentral; in DACH-Systemen andere Zugangslogik, aber Stigma-Effekt ähnlich relevant.",
+  "title": "Transpersonen in Indien: Angst vor Diskriminierung verdoppelt Risiko für Versorgungsverzögerung",
+  "sum": "Querschnittsstudie mit 97 Transpersonen in Maharashtra (Indien), um Prävalenz von Erkrankungen und Faktoren für verzögerten Versorgungszugang zu untersuchen.",
+  "result": "Angst vor Diskriminierung im Gesundheitswesen war unabhängig assoziiert mit schwerer Erkrankung (aOR 2,46, 95%-KI 1,05–5,76) und leichter Erkrankung (aOR 2,41, 95%-KI 1,06–5,47). Versorgungsverzögerung war mit Alter ≥35 Jahren (aOR 2,34), Grundschulbildung (aOR 2,89), finanziellen Engpässen (aOR 3,27), Diskriminierungsangst (aOR 3,61) und negativen Vorerfahrungen (aOR 2,48) assoziiert. Strukturelle Faktoren und Versorgungserfahrungen prägten Outcomes deutlich.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43197699",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Streed CG et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1371/journal.pone.0362595",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Policy-Studie; nicht direkt übertragbar (andere Versicherungslogik), aber zeigt Struktureffekt: Gesetze lenken Ressourcen und Personal um.",
+  "title": "Gesetze gegen Geschlechtsangleichung: Ärzte wandern ab, Versorgung kollabiert",
+  "sum": "Querschnittserhebung mit 289 Fachleuten für Trans*-Gesundheit in den USA (Nov. 2024–Jan. 2025), um Auswirkungen von Verbots- versus Schutzgesetzen auf Versorgungszugang, Personalstabilität und Patientenmigration zu vergleichen.",
+  "result": "In Bundesstaaten mit Schutzmandaten berichteten Kliniker deutlich bessere Erfahrungen (aAPR für TGD-Patientenversorgung 16,5, 95%-KI 7,66–35,4; für Autonomie 3,11, KI 2,32–4,17). In Verbotsstaaten: 12,2 % suchten Lizenz woanders, 11,2 % planten Umzug, 83,2 % kannten Trans*-Patienten/Familien mit Umzug, 58,9 % kannten weggezogene Kliniker. Spillover-Effekt auf Cisgender-Versorgung (aAPR 1,27).",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43140005",
+  "journal": "Arch Sex Behav",
+  "year": "2026",
+  "author": "Issler TC et al.",
+  "pubdate": "04.12.2026",
+  "added": "04.12.2026",
+  "doi": "10.1007/s10508-026-03581-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Psychotherapie-Stichprobe; Versorgungsimplikation: Traumascreen und -behandlung für LGBTQ+ relevant.",
+  "title": "Kindliche Geschlechtsnonkonformität: Missbrauch erklärt die Hälfte der psychischen Belastung",
+  "sum": "Querschnittsstudie mit 75 erwachsenen Psychotherapiepatienten in Deutschland, um Pfad zwischen Geschlechtsnonkonformität in der Kindheit, Kindheitsmisshandlung und psychischer Belastung zu untersuchen.",
+  "result": "Höhere Geschlechtsnonkonformität war mit stärkerer psychischer Belastung assoziiert; diese Beziehung war teilweise durch Kindheitsmisshandlung vermittelt – etwa die Hälfte des Gesamteffekts operierte über diesen Pfad. Geschlechtsspezifisch: Bei Frauen volle Mediation durch Misshandlung, bei Männern keine Mediation nachgewiesen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43051092",
+  "journal": "Radiography (Lond)",
+  "year": "2026",
+  "author": "Roberts A et al.",
+  "pubdate": "19.11.2026",
+  "added": "18.11.2026",
+  "doi": "10.1016/j.radi.2026.103621",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Studie zeigt praktische Versorgungsrisiken; Deutschland hat ähnliche Regulierungen (DIMDI), Datenlage zu Implementations-Problemen fehlt.",
+  "title": "Schwangerschaftsfragen in der Radiologie: Procedere für Transpersonen gefährdet Versorgungssicherheit",
+  "sum": "Analyse von Standardarbeitsverfahren für Schwangerschafts- und Stillabfragen vor ionisierender Strahlung in britischen Radiologieabteilungen (162 Einrichtungen), um Umsetzung geschlechtssensibler Abfragen zu evaluieren.",
+  "result": "55 % der Dienste verließen sich auf subjektive Einschätzung des Patientensex, 31 % fragten nach biologischem Geschlecht, 14 % fragten unabhängig von Geschlecht, ob Schwangerschaft bestand. Desexte Sprache ersetzte 'Frau/weiblich' in 91 % der Verfahren. 75 % der Verfahren führten über Empfehlungen hinausgehende Datenerfassungen durch. Folge: hohes Risiko für verpasste Schwangerschaften bei Frauen mit maskulinem Erscheinungsbild oder veränderter Dokumentation.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "42971903",
+  "journal": "Atherosclerosis",
+  "year": "2026",
+  "author": "Gijón-Conde T",
+  "pubdate": "30.10.2026",
+  "added": "02.11.2026",
+  "doi": "10.1016/j.atherosclerosis.2026.121941",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Spanische Primärversorgungsdaten, vergleichbare europäische Gesundheitssysteme, klinisch relevante Versorgungslücke in Behandlung und Monitoring.",
+  "title": "Lipidkontrolle bei schwerer Hypercholesterinämie: Männer erreichen Ziele häufiger",
+  "sum": "Querschnittsstudie mit elektronischen Gesundheitsakten von 6.071 Patienten mit schwerer Hypercholesterinämie in Spanien, um Geschlechtsunterschiede bei Erreichung von Non-HDL-Cholesterin-Zielen und Lipidsenker-Therapie zu untersuchen.",
+  "result": "Nur 3,8 % der Patienten erreichten das Non-HDL-Cholesterin-Ziel (<100 mg/dL). Männer erhielten intensivere Lipidsenker-Therapie (34,1 % vs. 26,0 %, p<0,001), hatten aber höhere Non-HDL-Cholesterin-Werte und erreichten das Ziel bei etablierter ASCVD häufiger (13,9 % vs. 6,1 %, p=0,001). Diabetes, Alter, Adipositas und ASCVD waren unabhängige Prädiktoren des Zielverfehlens, nicht die Therapieintensität.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43211143",
   "journal": "Womens Health (Lond)",
   "year": "2026",
