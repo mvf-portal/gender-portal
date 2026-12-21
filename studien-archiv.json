@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43211007",
+  "journal": "Eur J Neurol",
+  "year": "2026",
+  "author": "Paletta P et al.",
+  "pubdate": "Dez. 2026",
+  "added": "18.12.2026",
+  "doi": "10.1111/ene.70827",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Italien, öffentliche Register; Versorgungsunterschiede (Zugang, Diagnostik) sind biologisch nicht erklärbar – hier: gleichgestellt",
+  "title": "Zugang zur MS-Versorgung: Geschlechtergerechte Wartezeiten in Italien über 25 Jahre",
+  "sum": "Retrospektive Auswertung von 55.098 Patienten in Italien zur Frage, ob sich Geschlechterdifferenzen in Diagnostik, Therapie und Versorgungszugang bei Multiple-Sklerose-Patienten über 25 Jahre (2000-2024) verändert haben.",
+  "result": "Die Frau-zu-Mann-Quote sank von 2,08 (2000-2004) auf 1,86 (2020-2024), besonders bei Erkrankungsbeginn vor dem 45. Lebensjahr. Nach Propensity-Score-Matching zeigten sich keine signifikanten Geschlechterdifferenzen bei Zeit von Symptombeginn bis Diagnose und Therapieeinleitung. Beide Geschlechter profitierten von dramatisch verkürzten Wartezeiten.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43207304",
+  "journal": "J Int AIDS Soc",
+  "year": "2026",
+  "author": "Lippman SA et al.",
+  "pubdate": "Dez. 2026",
+  "added": "18.12.2026",
+  "doi": "10.1002/jia2.70232",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Brasilien, ähnliche Benachteiligung; Unterschied erklärt durch Zugang (strukturelle Vulnerabilität, COVID-Unterbrechung), nicht Biologie – moderate Effekte legen Kombination aus Versorgungsreform + Navigation nahe",
+  "title": "HIV-Prävention für trans Frauen: Peer-Navigation bringt wenig ohne Strukturreformen",
+  "sum": "RCT mit 392 trans Frauen in Brasilien (Nov 2020-Jun 2022) zur Wirkung eines geschlechtsaffirmativen Peer-Navigation-Interventionsprogramms auf HIV-Tests und PrEP-Einleitung über 12 Monate.",
+  "result": "Intention-to-treat: keine signifikanten Unterschiede in HIV-Tests (aOR 0,91; 95% KI 0,69-1,19); PrEP-Initiation nicht signifikant erhöht (aOR 1,61; 95% KI 0,92-2,81, p=0,096). Per-protocol: HIV-Tests signifikant höher bei Intervention (aOR 1,44; 95% KI 1,04-1,98). Subgruppe mit Sexarbeit zeigte höhere PrEP-Raten (aOR 2,26).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43202967",
+  "journal": "Cien Saude Colet",
+  "year": "2026",
+  "author": "Bomfim WC et al.",
+  "pubdate": "26.10.2026",
+  "added": "17.12.2026",
+  "doi": "10.1590/1413-812320263110.0866025",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Brasilien mit ELSI-Register; erklärt Unterschied primär durch Zugang (Bildung, Einkommen), nicht Biologie – für Deutschland relevant als Beispiel Dekomposition",
+  "title": "Funktionelle Einschränkung im Alter: Bildung erklärt Geschlechtsunterschiede in Brasilien",
+  "sum": "Querschnittstudie mit 5.000+ älteren Brasilianern (ELSI-Brazil 2015-2016) zur Frage, wie viel der Geschlechtsdifferenzen in alltäglichen Aktivitäten, instrumentellen Fähigkeiten und Mobilität durch Bildung und Einkommensarmut erklärt wird.",
+  "result": "Sozioökonomische Faktoren erklärten 9,1% der Differenzen in Basistätigkeiten, aber 30,6% in instrumentellen Aktivitäten und 29,1% in Mobilität. Bildung war der stärkste Faktor in allen drei Dimensionen; wenn Männer und Frauen gleiche Schulbildung hätten, würden Geschlechtslücken kleiner. Reduktion der Disparität erfordert soziale Determinanten adressieren.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43188059",
+  "journal": "BMC Pregnancy Childbirth",
+  "year": "2026",
+  "author": "Knudsen TS et al.",
+  "pubdate": "14.08.2026",
+  "added": "14.12.2026",
+  "doi": "10.1186/s12884-026-09808-5",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Verschiedene Länder/Systeme; erklärt Unterschied durch Zugang zu und Timing von Versorgung – biologische Unterschiede nicht im Fokus, aber Versorgungsgestaltung bestimmt Outcome",
+  "title": "Vorkonzeptionelle Versorgung bei Diabetes: Frühe Kontrolle senkt Fehlbildungsrisiko",
+  "sum": "Systematische Übersicht (51 Studien) zur Frage, ob strukturierte vorkonzeptionelle Betreuung von Frauen mit Typ-1- oder Typ-2-Diabetes die Schwangerschaftsergebnisse verbessert.",
+  "result": "Strukturierte Vorbetreuung war konsistent mit niedrigeren HbA1c-Werten in Früh­gravidität assoziiert; mehrere Studien deuteten auf reduziertes Fehlbildungs- und perinatales Sterblichkeitsrisiko hin, doch Evidenzqualität variabel. Frühere Antenatalbetreuung und möglicherweise reduziertes Abortrisiko. Evidenz für Typ-2-Diabetes begrenzt.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43184763",
+  "journal": "Support Care Cancer",
+  "year": "2026",
+  "author": "Squires LR et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.1007/s00520-026-11603-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada mit privatem Versicherungssystem; erklärt Unterschied durch Zugang zu kultursensitiver Versorgung und bestätigte Ausgrenzungserfahrung – handlungsorientiert (Curriculum, Leitlinienbedarf)",
+  "title": "Online-Selbsthilfe für LGBTQ+ Krebspatienten: Flucht vor unsensiblem System",
+  "sum": "Qualitative Studie mit 19 sexual und gender diverse Krebspatienten in Kanada zu Gründen für und gegen Online-Selbsthilfegruppen-Nutzung; reflexive thematische Analyse nach Health Equity Implementation Framework.",
+  "result": "Fünf zentrale Barrieren wurden benannt: Misstrauen in ein nicht auf SGD-Patienten ausgerichtetes Gesundheitssystem, unerfüllte Informationsbedürfnisse, Bedarf nach sozialer Verbindung mit ähnlich Betroffenen, Mangel an Zeit/Energie, unsicherer Zugang zu persönlichen Netzwerken. Online-Gruppen wurden als sicherere Räume wahrgenommen.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "42803116",
+  "journal": "Int J Soc Psychiatry",
+  "year": "2026",
+  "author": "Salvan T et al.",
+  "pubdate": "28.09.2026",
+  "added": "28.09.2026",
+  "doi": "10.1177/00207640261485556",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Italien, öffentliche Versorgung; Unterschied liegt an Schulung/Haltung der Behandelnden, nicht Biologie – klare Handlung: Curriculum",
+  "title": "Kompetenz für LGBTQ+-Patienten: Italienische Pflegekräfte brauchen mehr Schulung",
+  "sum": "Validierungsstudie des LGBT-DOCSS (Messinstrument für Versorgungskompetenz) bei 345 italienischen Psychosozialprofessionellen, mit Unterschiedsanalysen nach Beruf, Geschlechtsidentität und sexueller Orientierung.",
+  "result": "Pflegekräfte wiesen signifikant niedrigere Selbsteinschätzung der LGBTQ+-Kompetenz auf als ärzte/therapeuten (p<0,05). Nicht-heterosexuelle Professionelle zeigten höhere affirmative Einstellung und besseres Verständnis für LGBTQ+-Gesundheitsdisparitäten. Messmodell stabil über Geschlechts- und Orientierungsgruppen (CFI=0,944).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43207167",
   "journal": "Wound Repair Regen",
   "year": "2026",
