@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43218681",
+  "journal": "Aging Clin Exp Res",
+  "year": "2026",
+  "author": "Okuno R et al.",
+  "pubdate": "12.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1007/s40520-026-03513-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, aber Versorgungsproblem (Unterbehandlung) ist international relevant; Zugangsweg unterscheidet sich von Deutschland.",
+  "title": "Osteoporose bei Männern unterdiagnostiziert und unterbehandelt",
+  "sum": "Querschnittsstudie mit 1.040 Patienten ≥65 Jahre aus japanischen Innere-Medizin-Ambulanzen zur Prävalenz und Therapierate stratifiziert nach Geschlecht.",
+  "result": "Osteoporose-Prävalenz unterschied sich erheblich: Frauen 38,0% vs. Männer 15,8% (p<0,001). Behandlungsrate unter Osteoporose-Patienten: Frauen 34,7%, Männer nur 12,5% (p<0,001). Im multivariablen Modell waren hohes Alter, weibliches Geschlecht und niedriges BMI unabhängig assoziiert; die Assoziation mit Geschlecht wurde nach Anpassung für Griffstärke abgeschwächt, was auf muskuläre Kapazität als vermittelnde Mechanismus hindeutet.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218459",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Cao H et al.",
+  "pubdate": "30.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12889-026-29697-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Bewegungsempfehlungen sollten geschlechtsspezifisch differenzieren, aber Generalisierbarkeit auf Deutschland prüfbar.",
+  "title": "Mäßig intensive Aktivität wirkt gegen Bauchfett stärker bei Männern",
+  "sum": "Longitudinale Kohortenstudie mit 43.429 chinesischen Erwachsenen (2014–2020) zur geschlechtsspezifischen Assoziation von Bewegung und Sitzdauer mit BMI und abdominaler Adipositas.",
+  "result": "In vollständig angepassten Modellen: Sitzdauer >6 h/Tag assoziiert mit höheren Odds für BMI (OR=1,071, 95%CI 1,016–1,130) und abdominale Adipositas (OR=1,125, 95%CI 1,074–1,178). Moderate-vigorous physical activity assoziiert mit niedrigeren Odds (BMI OR=0,893, Abdomen OR=0,887). Signifikante Geschlechtsinteraktionen für MVPA mit beiden Outcomes (p=0,002 BMI; p<0,001 Abdomen): stärkere inverse Assoziation bei Männern für abdominale Adipositas (OR=0,874 Männer vs. OR=0,924 Frauen). Unterschied in ST-BMI-Assoziation nicht signifikant.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218411",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Moon DE et al.",
+  "pubdate": "01.10.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12889-026-29632-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südkorea; Arbeitsbedingte Risikocluster sind auch in Deutschland relevant, aber Berufsstruktur unterscheidet sich.",
+  "title": "Riskante Verhaltensmuster bei Arbeitern unterscheiden sich nach Geschlecht",
+  "sum": "Querschnittsstudie mit 8.246 koreanischen Arbeitern (3.285 Männer, 4.961 Frauen) mit geschlechtsspezifischer latenter Klassenanalyse von fünf Risikoverhalten.",
+  "result": "Männer: 68,8% niedriges Risiko, 25,6% hohes Risiko (Rauchen/Alkohol), 5,6% moderates Risiko. Frauen: 85,5% niedriges Risiko, 8,7% moderates Risiko, 5,7% hohes Risiko (multivariate Verhalten). Handwerker/Arbeiter zeigten höheres Risiko für Rauchen/Alkohol als Angestellte (aOR=1,31, 95%CI 1,01–1,69). Landwirtschaft/Fischerei ebenfalls erhöht (aOR=1,51, 95%CI 1,01–2,26). Bei Frauen: Handel/Service zeigten höheres Risiko (aOR=2,66 vor Anpassung, nicht signifikant nach Anpassung für Sozioökonomie).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43213892",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "van der Bie S et al.",
+  "pubdate": "04.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.3389/fimmu.2026.2000206",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbar mit Deutschland in Routinedatenqualität; Erklärt biologische Mechanismen von Geschlechtsunterschieden.",
+  "title": "Männer zeigen stärkere Entzündungs- und Gerinnungsantwort bei COVID-19",
+  "sum": "Retrospektive Analyse von Biomarkertrajektorien bei 3.362 hospitalisierten COVID-19-Patienten (62% männlich) in 11 niederländischen Kliniken mit wiederholten Labormessungen.",
+  "result": "Männer zeigten durchgehend höhere Konzentrationen von CRP, Ferritin, LDH und D-Dimer als Frauen über den gesamten Krankheitsverlauf, auch nach Anpassung für Aufnahmecharakteristika und Schweregrad. CRP, Ferritin und LDH erreichten ihren Höhepunkt zwischen Tag 13–22, D-Dimer und Thrombozytenzahl später um Tag 26. Unterschiede blieben signifikant nach Anpassung für Krankheitsschwere.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43213718",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Liu C et al.",
+  "pubdate": "04.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.3389/fendo.2026.1988543",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "China; Hypothese-generierend, kausalitätsbeweis fehlt; Mechanismus ist biologisch (Androgenabbau), aber Übertragbarkeit auf Deutschland begrenzt.",
+  "title": "Liraglutide vor Ovulationsinduktion senkt Androgene und verbessert Schwangerschaftsergebnisse mit Letrozol",
+  "sum": "Prospektive Kohortenstudie mit 154 Frauen mit anovulatorischem PCOS, die eine Liraglutid-Präkonzeptionsphase durchliefen und anschließend Letrozol (n=92) oder Clomifen (n=46) erhielten.",
+  "result": "72 (46,8%) von 154 Frauen erlebten mindestens ein Liraglutid-nebenwirkungsereignis; 4 (2,6%) brachen wegen gastrointestinaler Nebenwirkungen ab. Mediane FAI-Reduktion (Freier Androgen-Index): -3,36 Prozentpunkte (95% Bootstrap-CI -4,01 bis -2,94; p=2,16×10⁻²⁴). Ovulation pro Zyklus: Letrozol 73,9% vs. Clomifen 64,4%. Klinische Schwangerschaft: Letrozol 41,3% vs. Clomifen 23,9% (Score RR 1,73, 95%CI 1,01–3,12; p=0,045), adjustiertes RR 1,72 (95%CI 0,98–3,00; p=0,058). Zeit bis Schwangerschaft kürzer mit Letrozol (adjustierte HR 2,18, 95%CI 1,11–4,29).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43199799",
+  "journal": "Rheumatology (Oxford)",
+  "year": "2026",
+  "author": "Sa W et al.",
+  "pubdate": "02.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1093/rheumatology/keag671",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "UK-Daten, europäisches System mit ähnlicher Dokumentation; zeigt wo Geschlechterdifferenzierung medizinisch sinnvoll ist und wo nicht.",
+  "title": "Geschlecht bestimmt Subtyp der Juvenilen Arthritis, nicht Behandlungsergebnis",
+  "sum": "UK-weite Kohortenstudie mit 1.142 Kindern mit neu diagnostizierter Arthritis, stratifiziert nach Geschlecht für Subtyp, Behandlungszeitpunkt und 6- sowie 12-Monats-Ergebnisse.",
+  "result": "Geschlecht prägte Altersverteilung und Subtyp-Verteilung stark (Frauen 64,4% aller Kategorien außer Enthesitis-arthritis), aber nicht unabhängig Behandlungszeitpunkt (Cox-Modell HR=0,86, 95%CI 0,73–1,04, p=0,125 für MTX) oder 12-Monats-Ergebnisse. Unterschiede in Basisdaten (Entzündungsmarker) waren gering. 12-Monats-Unterschiede in männlichen Kindern verschwanden nach Anpassung.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43211007",
   "journal": "Eur J Neurol",
   "year": "2026",
