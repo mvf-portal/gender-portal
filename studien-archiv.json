@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43235289",
+  "journal": "BMC Cardiovasc Disord",
+  "year": "2026",
+  "author": "Li J et al.",
+  "pubdate": "06.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12872-026-06708-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA/CDC WONDER; Geschlechtsunterschiede mit Zugang/Lifestyle confoundiert; Replikation in deutschen Daten würde RKI-Todesursachen-Statistik erfordern.",
+  "title": "Männer mit Diabetes und Herzinfarkt sterben 1,5-fach häufiger – Unterschiede nach Ethnie und Region persistent",
+  "sum": "US-Trend-Analyse mit CDC WONDER-Daten (1999–2023) von 763.977 Todesfällen mit genanntem Diabetes und ischämischer Herzerkrankung prüfte, ob Sterblichkeitstrends und Disparitäten nach Geschlecht, Ethnie und Region unterschiedlich waren.",
+  "result": "Gesamtaltersadjustierte Sterblichkeitsrate 15,07/100.000. Männer: 17,48, Frauen: 11,26 (Ratio 1,5:1). Non-Hispanic Black: 23,21, Hispanic: 17,72, Non-Hispanic White: 12,74. Süden der USA höchste Raten, ländliche Gebiete höher als städtische. Trend insgesamt fallend (AAPC –1,8%), aber Disparitäten persistent. Erklärung: Zugangshürden und Behandlungsbias nicht untersucht, nur Trends.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235242",
+  "journal": "Biol Sex Differ",
+  "year": "2026",
+  "author": "Liu L et al.",
+  "pubdate": "18.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s13293-026-01033-1",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "China, aber Mechanismus biologisch begründet und dosisunabhängig; AWMF-Leitlinien zum VTE-Screening könnten geschlechtergetrennte Schwellenwerte erwägen.",
+  "title": "Insulinresistenz und Thromboembolie-Risiko nur bei Frauen erhöht",
+  "sum": "Chinesische Querschnittsstudie mit 4034 stationären Patienten prüfte, ob erhöhte Insulinresistenzmarker (CHG und TyG) mit Venenthrombosen assoziiert sind und ob dieser Zusammenhang zwischen Männern und Frauen unterschiedlich vermittelt wird.",
+  "result": "Erhöhte CHG- und TyG-Indizes waren ausschließlich bei Frauen mit höherem VTE-Risiko assoziiert (CHG: OR 1,81, 95% CI 1,45–2,25; TyG: OR 1,38, 95% CI 1,17–1,64). Bei Männern keine signifikante Assoziation. Entzündungs- und Gerinnungsmarker (D-Dimer, Thrombozyten-Leukozyten-Ratio) vermittelten 10–15% des Effekts bei Frauen. Biologischer Mechanismus: geschlechtsspezifische Unterschiede in Östrogen-abhängiger Entzündung und Gerinnungsaktivierung.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235174",
+  "journal": "BMC Musculoskelet Disord",
+  "year": "2026",
+  "author": "Vicente-Mampel J et al.",
+  "pubdate": "02.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12891-026-10459-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, kleines N, aber Mechanismus psychosozial; in Deutschland würde Versorgungsauftrag psychosomatische Mitbehandlung erfordern.",
+  "title": "Frauen mit früher Knie-Arthrose berichten mehr Behinderung trotz gleicher Knorpelschäden",
+  "sum": "Spanische Querschnittsstudie mit 57 Patienten (35 Männer, 22 Frauen) mit früher Patellofemoralarthrose prüfte, ob Geschlecht Schmerz, Behinderung und Knorpelveränderungen (T2-Mapping-MRT) vorhersagt.",
+  "result": "Frauen berichteten signifikant höhere Behinderung (WOMAC-Scores; β=–0,21, p=0,014) als Männer, obwohl Schmerzwahrnehmung gleich war (p=0,277). Angst vor Bewegung (Tampa Scale) war stärkster Prädiktor für beide (erklärt 81–85% der Varianz). Knorpelqualität im MRT unterschied sich minimal zwischen Geschlechtern. Erklärung: psychosoziale Faktoren, nicht strukturelle Pathologie.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235041",
+  "journal": "Cancer Med",
+  "year": "2026",
+  "author": "Kirmani N et al.",
+  "pubdate": "Dez. 2026",
+  "added": "23.12.2026",
+  "doi": "10.1002/cam4.72490",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA/SEER, aber biologische Hypothese; Geschlechterparität in Register-Auswertungen wichtig.",
+  "title": "Frauen mit Merkelzellkarzinom haben bessere Überlebenschancen – in lokalisierten und regionalen Stadien persistent",
+  "sum": "US-Kohortenstudie mit 3608 Patienten aus SEER-Datenbank (2012–2022) verglich Gesamtüberleben nach Merkelzellkarzinom zwischen Männern und Frauen vor und nach Zulassung von Immun-Checkpoint-Inhibitoren 2017.",
+  "result": "Frauen hatten besseres Gesamtüberleben in lokalisierten (HR 0,65, p<0,001) und regionalen Stadien (HR 0,70, p<0,001) in beiden Epochen. Im metastasierten Stadium kein Vorteil für Frauen; nach ICI-Zulassung sogar Vorteil für Männer (p=0,023). Der Vorteil persistierte über Behandlungsepoche hinweg. Erklärung unklar: möglicherweise sexologische Unterschiede in Immunantwort oder biologischer Aggressivität des Tumors.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43046717",
+  "journal": "J Trauma Dissociation",
+  "year": "2026",
+  "author": "Brusky B et al.",
+  "pubdate": "18.11.2026",
+  "added": "18.11.2026",
+  "doi": "10.1080/15299732.2026.2764710",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Frankreich; methodenorientiert aber auf klinisch relevante Population; zeigt, dass psychometrische Neutralität zur Versorgung essentiell ist.",
+  "title": "Dissoziativen-Symptom-Skala misst zuverlässig über Geschlechtsidentität und sexuelle Orientierung hinweg",
+  "sum": "Französische Validierungsstudie mit 2175 Probanden testete, ob ein kurzes Dissociative-Symptoms-Instrument (DSS-B) bei Personen verschiedener Geschlechtsidentität und sexueller Orientierung gleich funktioniert (Messinvarianz-Analyse).",
+  "result": "Interne Konsistenz gut (α=0,86). Faktorielle Struktur stabil, Konfigurale, Metrik und Skalarinvarianz über alle Gruppen gestützt (p>0,05). Konvergente Validität: DSS-B assoziiert mit PTSD/CPTSD-Symptomen (r stark), Traumaexposition und Bewältigungsstrategie. Keine psychometrischen Unterschiede zwischen Geschlechtsidentitäten/sexuellen Orientierungen. Erkenntnis: Das Instrument ist anwendbar, die mentale Folgenbelastung misst Geschlechtsidentität ab, nicht das Screening-Tool.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "42853669",
+  "journal": "Int J Cancer",
+  "year": "2027",
+  "author": "Kjaer TK et al.",
+  "pubdate": "15.02.2027",
+  "added": "09.10.2026",
+  "doi": "10.1002/ijc.70770",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänische Kohortendaten übertragbar auf deutsches Versicherungssystem, keine spezifischen Geschlechtereffekte, aber stratifizierbar.",
+  "title": "Bildungsungleichheit verschärft Langzeiterkrankungen nach Krebsbehandlung",
+  "sum": "Dänische Kohortenstudie mit 109.224 Krebsüberlebenden und 574.022 Kontrollpersonen prüfte, ob Bildungsstand und Wohnstatus die Rate neuer Erkrankungen nach Krebs vorhersagen.",
+  "result": "Überlebende mit niedriger Schulbildung hatten höhere Raten chronischer Atemwegserkrankungen (HR 1,30–1,55), Herzinsuffizienz (HR 1,50–1,54), Diabetes (HR 1,67–1,95) und Depression (HR 1,32–1,37) als höher Gebildete. Alleinleben zeigte schwächere, aber konsistente Assoziationen. Der Effekt war unabhängig von Krebsart und Behandlung und deutet auf soziale Determinanten als Erklärung.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43229248",
   "journal": "Scand J Trauma Resusc Emerg Med",
   "year": "2026",
