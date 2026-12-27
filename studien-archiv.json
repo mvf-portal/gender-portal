@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43242406",
+  "journal": "Psychogeriatrics",
+  "year": "2027",
+  "author": "Muslem R et al.",
+  "pubdate": "Jan. 2027",
+  "added": "26.12.2026",
+  "doi": "10.1111/psyg.70260",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Versicherungssystem; Befund zeigt biologische und/oder Zuschreibungsmuster durch Behandelnde",
+  "title": "Depressive Symptome im Alter: Frauen berichten mehr Schmerz und Appetitlosigkeit, Männer mehr Suizidgedanken",
+  "sum": "Die Studie untersuchte Geschlechtsunterschiede in der klinischen Präsentation von Depression bei 605 älteren Patienten (229 Männer, 376 Frauen) mittels standardisiertem Depressionsfragebogen in den Niederlanden.",
+  "result": "Frauen berichteten signifikant häufiger somatische und affektive Symptome wie Schmerz (p < 0,05), verminderter Appetit und erhöhte Ablehnungsempfindlichkeit. Männer zeigten hingegen häufiger Symptome wie distinkte depressive Stimmung, verminderte Beteiligung, Hypersomnie und Suizidgedanken (p < 0,05). Diese Unterschiede in der Symptompräsentation könnten diagnostische Genauigkeit verbessern, wenn sie bei der klinischen Bewertung berücksichtigt werden.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43238012",
+  "journal": "Curr Oncol",
+  "year": "2026",
+  "author": "Goodall K et al.",
+  "pubdate": "28.11.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/curroncol33120740",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Australien, ähnliche Ressourcenlage; nur Zugang/Behandlungsmuster gezeigt, nicht die biologischen Gründe",
+  "title": "Darmkrebschirurgie: Frauen weniger Komplikationen, aber kein Überlebensvorteil",
+  "sum": "Retrospektive Kohortenstudie zu Geschlechtunterschieden bei 412 Patienten (208 Männer, 204 Frauen) mit Stadium-IV-Darmkrebs in zwei australischen Krankenhäusern (2010–2022).",
+  "result": "Frauen hatten häufiger Darmkrebse proximaler lokalisiert (83,5 % vs. 72,5 %; p = 0,008) und weniger chirurgische Komplikationen (14,8 % vs. 24,6 %; p = 0,012). Das 5-Jahres-Überleben betrug 29,8 % bei Männern und 25,8 % bei Frauen. Die adjustierte Hazard Ratio für Frauen vs. Männer war 1,25 (95 % CI 0,96–1,63; p = 0,101), nicht statistisch signifikant. Perioperative Muster unterschieden sich nach Geschlecht, aber es wurde kein signifikanter Überlebensvorteil oder -nachteil nachgewiesen.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43236963",
+  "journal": "Biochem Med (Zagreb)",
+  "year": "2027",
+  "author": "Akarsu T et al.",
+  "pubdate": "15.02.2027",
+  "added": "24.12.2026",
+  "doi": "10.11613/BM.2027.010702",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkei, laborchemische Standards; biologischer Unterschied ohne erkannte klinische Konsequenzen für Versorgung",
+  "title": "Spurenelemente: Frauen haben höhere Zinkwerte als Männer",
+  "sum": "Die Studie etablierte geschlechtsspezifische Referenzintervalle für Serum-Zink, -Kupfer und -Selen bei 175 gesunden türkischen Erwachsenen (116 Frauen, 59 Männer) mittels Massenspektrometrie.",
+  "result": "Serum-Zinkkonzentrationen waren bei Frauen signifikant höher als bei Männern (p < 0,001), während Kupfer und Selen keine signifikanten Geschlechtsunterschiede zeigten. Die geschlechtsspezifischen Referenzintervalle waren Zink 6,38–40,67 µmol/L (Frauen) vs. 4,70–23,11 µmol/L (Männer). Serum-Zink zeigte eine signifikante negative Korrelation mit Alter (ρ = –0,41, p < 0,001), während Kupfer und Selen altersunabhängig waren.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43224276",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Ayande REA et al.",
+  "pubdate": "03.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12889-026-29740-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Ghana, niedrigeinkommiges Land; Befund zur psychischen Müttergesundheit, begrenzte Übertragbarkeit auf deutsches System",
+  "title": "Mütter in Ghana: Ein Drittel entwickelte Coronaangststörung in der Schwangerschaft",
+  "sum": "Retrospektive gemischte Methoden-Studie bei 221 ghanaischen Müttern, die während der Pandemie schwanger waren, zur psychosozialen Belastung durch COVID-19-Stressoren mittels standardisierter Angst- und Obsessions-Skalen.",
+  "result": "Dysfunktionale Coronavirus-bezogene Angst (CAS) trat bei 11 % auf, dysfunktionales Denken über COVID-19 (OCS) bei 33 %. In adjustierten Modellen: höhere Gesundheitskompetenz assoziiert mit niedrigeren CAS-Werten (β = –0,43, 95 % CI [–0,80, –0,05]). Einkommensverlust sagte höhere CAS-Werte voraus (β = 1,30, 95 % CI [0,07, 2,53]). Qualitative Analyse ergab drei Themendomänen: Pandemieauswirkungen, Adaptationen und soziale Unterstützungsnetzwerke. Die Ergebnisse unterstreichen die Bedeutung von Telegesundheit und Gesundheitskompetenz für zukünftige Krisen.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43222197",
+  "journal": "JAMA Netw Open",
+  "year": "2026",
+  "author": "Zhang C et al.",
+  "pubdate": "01.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1001/jamanetworkopen.2026.50065",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, aber Zugang zur Versorgung/Ressourcenausstattung ist zentral; unklar ob auf deutsches System übertragbar",
+  "title": "Psychische Gesundheit von LGBQ+-Jugendlichen: Schulberater senken Depressionslücke, Antidiskriminierungsgesetze nicht",
+  "sum": "Querschnittsstudie mit 27 208 US-Schülern (2021 und 2023 Youth Risk Behavior Survey) zur Frage, ob Antidiskriminierungsgesetze der Bundesstaaten und Schulberater-Verfügbarkeit die psychische Gesundheitslücke zwischen LGBQ+- und heterosexuellen Jugendlichen verringern.",
+  "result": "LGBQ+-Jugendliche berichteten depressive Symptome zu 67,1 % vs. 33,2 % bei heterosexuellen Jugendlichen – eine Lücke von 33,9 Prozentpunkten (95 % CI 31,6–36,2). Mobbing und Schulgewalt erklärten nur 18,3 % dieser Lücke; 62,8 % blieben ungeklärt. Jede Erhöhung der Schulberater-Verfügbarkeit um 1 SD war mit 1,1 Prozentpunkte kleinerer Depressionslücke assoziiert (95 % CI –2,1 bis –0,1); Antidiskriminierungsgesetze zeigten keine signifikante Assoziation (0,72 Prozentpunkte; 95 % CI –1,27 bis 2,70).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "42868652",
+  "journal": "Curr Opin Psychol",
+  "year": "2026",
+  "author": "Bear JB et al.",
+  "pubdate": "05.10.2026",
+  "added": "13.10.2026",
+  "doi": "10.1016/j.copsyc.2026.102465",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Thema betrifft Versorgungsorganisation indirekt; eher Karriereforschung als Versorgungsversorgung",
+  "title": "Lohnverhandlungen: Geschlechtsunterschiede schwinden, aber Effekte bleiben situativ",
+  "sum": "Narrative Review von Forschung zu Geschlechtunterschieden in Verhandlungsinitiation, -verhalten und -erfolg; Analyse von 30 Jahren Literatur zu Moderatoren, Mechanismen und neueren Befunden.",
+  "result": "Frühere Befunde zeigten, dass Frauen weniger häufig Verhandlungen initiieren und weniger wettbewerbsorientiert verhandeln. Neuere Studien replizieren einige Effekte nicht oder zeigen gar Umkehrungen: In bestimmten Fällen verhandeln Frauen häufiger als Männer, und weibliche Verhandlungspartner werden lieber gemocht als männliche. Kleine bis mittlere Effekte sind typisch (I² > 90 % Heterogenität). Kontextuelle Faktoren wie strukturelle Ambiguität und Geschlechtssalienz moderieren Effekte. Stichprobengröße könnte Inkonsistenzen erklären.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43239448",
   "journal": "Toxins (Basel)",
   "year": "2026",
