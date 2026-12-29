@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43246659",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Nakamura S et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fendo.2026.2037352",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Japan, aber biologischer Effekt (Estron-IL-6-Entzündung) systemübergreifend relevant; Übertragung auf Deutschland primär für pathophysiologisches Verständnis",
+  "title": "Estron-Spiegel im Herzinfarkt: schützende Wirkung bei Frauen, nicht bei Männern",
+  "sum": "Kohortenstudie an 268 japanischen Erwachsenen (170 mit Herzinsuffizienz) zur Assoziation von Estron mit IL-6 und Hospitalisierungsrisiko, geschlechtsspezifisch analysiert.",
+  "result": "Estron war mit erhöhtem IL-6 assoziiert (adjustierte Ratio 1,29 pro Estron-Verdopplung; 95%-KI 1,09–1,53; p=0,004 in der HF-Gruppe). In der explorativen Prognose: Höheres Estron war mit niedrigerem HF-Hospitalisierungsrisiko bei Frauen assoziiert (HR 0,26; 95%-KI 0,09–0,76; p=0,014), nicht aber bei Männern (HR 1,95; 95%-KI 0,55–6,95; p=0,302); Interaktion signifikant (p=0,017).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43244145",
+  "journal": "Int J Urol",
+  "year": "2026",
+  "author": "Hasegawa A et al.",
+  "pubdate": "Dez. 2026",
+  "added": "27.12.2026",
+  "doi": "10.1111/iju.70776",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, aber Muster der Versorgungsinanspruchnahme typisch für viele Länder; begrenzte deutschsprachige Vergleichsdaten",
+  "title": "Harnwegsbeschwerde bleiben oft unbehandelt – Männer im höheren Alter suchen häufiger Hilfe",
+  "sum": "Querschnittanalyse von 4867 Personen mit Symptomen der unteren Harnwege in Japan zum Geschlecht und Alter als Einflussgrößen für das Aufsuchen ärztlicher Hilfe.",
+  "result": "86,7 % hatten niemals ärztliche Hilfe in Anspruch genommen. Bei Männern war höheres Alter mit gestiegener Hilfesiege assoziiert (aOR 1,90; 95%-KI 1,53–2,37), bei Frauen zeigte sich keine klare altersabhängige Assoziation (aOR 0,97; 95%-KI 0,76–1,23). Die Interaktion zwischen Alter und Geschlecht war signifikant (aOR 0,51; 95%-KI 0,38–0,68).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43223582",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Asegidie LY et al.",
+  "pubdate": "20.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1136/bmjopen-2026-122189",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Äthiopien, aber Muster von Zugangsbarrieren und Bildungsabhängigkeit auch in ressourcenlimitierten Einstellungen in Europa relevant",
+  "title": "Ernährungsberatung vor Schwangerschaft: Bildung und Verfügbarkeit der Dienste entscheidend",
+  "sum": "Querschnittstudie an 621 Frauen in Nordäthiopien zur Häufigkeit und zu Faktoren im Zusammenhang mit Wissen und Praxis von Ernährungsberatung vor Konzeption.",
+  "result": "Gutes Wissen über Ernährungsberatung vor Konzeption: 32,9 % (95%-KI 29,2–36,5 %); gute Praxis: 25,4 % (95%-KI 22,0–28,8 %). Faktoren für Wissen: Frauenbildung College+ (aOR 4,86; 95%-KI 1,89–12,50), Ehemann Sekundarbildung (aOR 4,96; 95%-KI 2,26–10,90) oder College+ (aOR 4,52; 95%-KI 1,93–10,60), Abortgeschichte (aOR 3,63; 95%-KI 1,32–9,94), chronische Erkrankung (aOR 3,12; 95%-KI 1,20–8,11), verfügbare Beratungsstelle (aOR 10,05; 95%-KI 4,85–20,83). Für Praxis: Frauensekundarbildung (aOR 3,31; 95%-KI 1,58–6,92) oder College+ (aOR 4,16; 95%-KI 1,66–10,40), Ehemann Sekundarbildung (aOR 2,74; 95%-KI 1,15–6,54) oder College+ (aOR 4,19; 95%-KI 1,70–10,36), gutes Wissen (aOR 3,87; 95%-KI 2,57–5,84), Entfernung <5 km zur Gesundheitseinrichtung (aOR 0,38; 95%-KI 0,17–0,86).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43210843",
+  "journal": "Am J Mens Health",
+  "year": "2026",
+  "author": "Glasser NJ et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1177/15579883261519950",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, aber Interaktion von Geschlechternormen mit Zugangsbarrieren und Bildung systematisch relevant",
+  "title": "Männlichkeitsnormen in der Jugend prägen Herzgesundheit unterschiedlich nach Rasse und Bildung",
+  "sum": "Längsschnittstudie an 3920 US-amerikanischen Männern zur Assoziation von Geschlechterausdruckstilen in Jugend und jungem Erwachsenenalter (1994–2009) mit kardiovaskulärer Gesundheit (Life's Essential 8) im mittleren Alter (2016–2018), stratifiziert nach Rasse/Ethnizität, Familienstand, Versicherungsstatus und Bildung.",
+  "result": "Weder adoleszentes noch junges Erwachsenenalter-MGE präsagte insgesamt LE8. Höheres adoleszentes MGE war assoziiert mit besseren Glucose- (1,75 Punkte; 95%-KI 0,09–3,40) und BMI-Scores (3,15; 95%-KI 1,09–5,21), aber schlechteren Ernährungs- (–1,59; 95%-KI –3,14––0,04) und Tabak-Scores (–3,26; 95%-KI –4,97––1,54). Moderation: Junges Erwachsenenalter-MGE präsagte höheres LE8 bei nicht-hispanischen afroamerikanischen Männern (4,88; 95%-KI 2,14–7,62) und Männern ohne High-School-Diplom (6,36; 95%-KI 1,47–11,24), aber niedrigeres LE8 bei höherer Bildung.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43209714",
+  "journal": "Cien Saude Colet",
+  "year": "2026",
+  "author": "Oliveira Junior JB et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1590/1413-812320263112.14082026",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review"
+  ],
+  "errata": [],
+  "transfer": "Brasilien mit Systembedingungen unterschiedlich zu Deutschland, aber Barrierenmuster für marginalisierte Gruppen strukturell relevant",
+  "title": "LGBTQIA+-Patienten in Brasilien: Diskriminierung, Barrieren und Chancen der Primärversorgung",
+  "sum": "Scoping Review von 28 Studien zur Nutzung und Barrieren der Primärversorgung für LGBTQIAPN+-Personen in Brasilien mit Synthese von institutionellen, strukturellen und professionellen Hürden sowie gelungenen Praktiken.",
+  "result": "Drei Themenbereiche identifiziert: (1) institutionelle und strukturelle Zugangsbarrieren (Diskriminierung, mangelnde Vertrautheit der Dienste mit LGBTQIA+-Themen); (2) Lücken in Ausbildung und Praxis von Fachpersonen (fehlende SOGIESC-Kompetenz, stigmatisierende Haltungen); (3) inklusive Praktiken, die Prinzipien von Integralität und Équité befolgen, zeigen transformatives Potenzial. Schlussfolgerung: Notwendigkeit gezielter Bildungs- und Versorgungspolitik für diese Population.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43204986",
+  "journal": "Braz J Infect Dis",
+  "year": "2026",
+  "author": "de Paula da Silva AA et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.bjid.2026.105983",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Lateinamerika mit unterschiedlichem Versicherungssystem; Datenmuster zur Geschlecht-Alter-Interaktion jedoch verallgemeinerbar",
+  "title": "Geschlecht und Alter prägen COVID-19-Hospitalisierung und Sterblichkeit unterschiedlich",
+  "sum": "Analyse von 148.304 COVID-19-Fällen in Brasilien nach Geschlecht, Alter und Einkommensgruppe zur Kartierung von Versorgungsungleichheiten während der Pandemie.",
+  "result": "Männer und ältere Erwachsene zeigten höhere Hospitalisierungsraten; Hospitalisierungen sanken über Zeit bei Frauen um –18,7 %, bei Männern um –21,2 %, bei älteren Erwachsenen um –13,6 %. Sterblichkeitsunterschiede nach Geschlecht nur in der frühen Pandemie, persistent bei Älteren; keine klaren Unterschiede nach Einkommensgruppe. Slope-Index-of-Inequality-Analysen zeigten Reduktion absoluter Ungleichheiten über Zeit.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43235168",
   "journal": "BMC Musculoskelet Disord",
   "year": "2026",
