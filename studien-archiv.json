@@ -73,6 +73,24 @@
   "aufgenommen": "2026-12-31"
  },
  {
+  "pmid": "43212529",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Hübelová D et al.",
+  "pubdate": "11.09.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s12889-026-29234-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Tschechische Zensus- und Routinedaten, vergleichbares Transitionssystem wie Teile Ostdeutschlands.",
+  "title": "Regionale Gesundheitsungleichheit trotz Wirtschaftswachstum: 20 Jahre Daten aus Tschechien",
+  "sum": "Räumliche Analyse von 57 Gesundheitsindikatoren in 77 Regionen Tschechiens über 20 Jahre (2001–2021), um zu prüfen, ob wirtschaftliche Entwicklung und europäische Integration die regionalen Unterschiede verringert haben.",
+  "result": "Trotz wirtschaftlichen Fortschritts verstärkten sich regionale Ungleichheiten in manchen Bereichen: Die Bildungsungleichheit (Theil-Index 9,98–8,47) blieb die höchste aller Kategorien. Räumliche Cluster niedriger Werte in nord- und nordwestlichen Grenzgebieten blieben über alle drei Messzeitpunkte stabil. Besonders Zugang zu Gesundheitswesen und Umweltstatus verschärften sich im zweiten Jahrzehnt. Moran's-I-Werte für Gesundheitsergebnisse blieben konsistent hoch (0,55–0,54), obwohl regionale Disparitäten in einzelnen Determinanten variierten. Die Autoren betonen: Makroökonomischer Wohlstand übersetzt sich nicht automatisch in Gesundheitsgerechtigkeit.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43100203",
   "journal": "Twin Res Hum Genet",
   "year": "2026",
