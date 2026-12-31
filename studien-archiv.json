@@ -1,5 +1,97 @@
 [
  {
+  "pmid": "43257855",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Chen Z et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1371/journal.pone.0364750",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA – strukturelle Barrieren (Obdachlosigkeit, Sexarbeit) sind übertragbares Versorgungsproblem; deutsche Daten zu DrogennutzerInnen und HCV-Zugang fehlen.",
+  "title": "Hepatitis-C-Behandlung: Frauen unter Drogennutzern seltener engagiert",
+  "sum": "Vergleich von Geschlechtsunterschieden in HCV-Seroprävalenz, Risikofaktoren und Behandlungsinitiation bei 322 Frauen und 539 Männern, die Drogen injizieren, in New York State.",
+  "result": "HCV-Seroprävalenz unterschied sich nicht (Frauen 58,26 % vs. Männer 59,32 %, p=0,760); allerdings initierten Frauen mit HCV-Diagnose seltener eine Behandlung (40,78 % vs. 64,14 %, p=0,0001) und schlossen sie seltener ab (33,01 % vs. 55,05 %, p=0,0003). Bei Frauen waren Obdachlosigkeit (aOR=1,95), Sexarbeit (aOR=3,96), Bisexualität (aOR=2,19) und ländlicher Wohnort (aOR=2,68) mit höherer HCV-Seroprävalenz assoziiert – diese Faktoren zeigten sich bei Männern nicht. Die Studie zeigt strukturelle Vulnerabilität als Zugangsbarriere zur HCV-Behandlung bei Frauen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256848",
+  "journal": "Ann Agric Environ Med",
+  "year": "2026",
+  "author": "Przysucha A et al.",
+  "pubdate": "17.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.26444/aaem/224389",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Global dokumentiert, auch in Europa; Versorgungsaspekt (Laientraining, Dispatch-Verfahren) auf Deutschland übertragbar.",
+  "title": "AED-Einsatz bei Herzstillstand: Frauen erhalten weniger Defibrillation durch Laien",
+  "sum": "Systematischer Review von 10 Studien (2014–2024) zur Geschlechterdifferenz im Einsatz von automatisierten externen Defibrillatoren (AED) durch Laien bei außerklinischen Herzstillständen.",
+  "result": "In den meisten Studien erhielten Frauen seltener einen AED als Männer; der Unterschied war größer im öffentlichen Raum und remote Lokationen, in privaten Settings teilweise nicht signifikant. Nach Kontrolle für Einsatzort verschwand der Unterschied teilweise. Die Studie zeigt einen kontextabhängigen Geschlechtsdisparität, vermutlich durch Unbehagen bei Brustfreilegung durch Laien bei Frauen. Standardisierte Schulung und Dispatch-Leitlinien zur Brustfreilegung sind notwendig.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43252577",
+  "journal": "East Mediterr Health J",
+  "year": "2026",
+  "author": "Sarkar J et al.",
+  "pubdate": "11.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.26719/2026.32.11.788",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Palästinensische Routinedaten, globales Phänomen; zeigt, wie Konflikt Versorgungszugang limitiert – relevant für Versorgungsplanung in fragilen Systemen.",
+  "title": "Gaza: Konflikt unterbricht Mutter-Kind-Versorgung – Unterernährung und Geburtsrückgang",
+  "sum": "Sekundäranalyse von Routinedaten des Palestinian Central Bureau of Statistics (2000–2020) zu Trends in Kinderernährung, Stillpraktiken, Fertilität, Kontrazeptiva-Nutzung und Mütterliche-Gesundheit-Versorgung während Konfliktperioden.",
+  "result": "Deutlichste negative Effekte auf Kinderernährung in Konflikt-Jahren 2004, 2006, 2010: durchschnittlich 9,7 % der Kinder unterernährt (stunting); nur 29,2 % der Säuglinge 0–5 Monate ausschließlich gestillt; Gesamtfertilität sank von 6,8 (2000) auf 3,9 (2019–2020); 48,4 % Zugang zu Kontrazeption, 98,7 % Antenatal-Care, aber nur 47,8 % postnatal-Care durch geschultes Personal. Konflikt wirkt als Versorgungsbarriere für Mütter und Kinder durch Systemzusammenbruch.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43247417",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Cruz-Piñeiro R et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2036010",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA – Zugangsbarrieren durch Versicherungssystem übertragbar auf Diskussionen über Migranten-Gesundheit, aber amerikanische Besonderheiten begrenzen direkte Übertragung.",
+  "title": "Lateinamerikanische Migranten in USA: Versicherungslücken trotz guter Selbsteinschätzung",
+  "sum": "Querschnittanalyse von 2024-Daten des Current Population Survey (CPS ASEC) mit 26,3 Mio. Latino- und 12,4 Mio. mexikanischen Immigranten in den USA zur Dokumentation von Versicherungslücken, Arbeitsmarkt-Integration und selbstbewertetem Gesundheitsstatus.",
+  "result": "28,8 % der Latino-Immigranten (7,5 Mio., davon 4,2 Mio. Mexikaner) fehlte jegliche Krankenversicherung; Konzentration in Texas und Kalifornien, niedrige Schulbildung, Beschäftigung im Niedriglohnsektor. Trotzdem berichten 85,9 % der mexikanischen Migranten exzellente/gute Gesundheit – Paradoxon zwischen objektiver Vulnerabilität und subjektiver Wahrnehmung. Strukturelle Barrieren (Arbeitsmarkt, Versicherung) sind die dominanten Zugangsursachen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43100203",
+  "journal": "Twin Res Hum Genet",
+  "year": "2026",
+  "author": "Obeso A et al.",
+  "pubdate": "27.11.2026",
+  "added": "27.11.2026",
+  "doi": "10.1017/thg.2026.10110",
+  "pubtype": [
+   "Journal Article",
+   "Twin Study"
+  ],
+  "errata": [],
+  "transfer": "Finnische Kohortendaten, Zwillingsdesign; Effekt ist biologisch (genetisch-endokrin), keine Versorgungsmassnahme getestet.",
+  "title": "Glukosestoffwechsel bei Übergewicht: Gen-Geschlechts-Wechselwirkung bei Frauen",
+  "sum": "Längsschnittstudie an 373 finnischen Zwillingen (39 % Männer) mit BMI-Messungen vom Alter 11,5 bis 37 Jahren, um Assoziationen zwischen BMI-Trajektorien und neun Plasma-Glukose-Metaboliten zu prüfen und Wechselwirkungen mit genetischer Veranlagung und Pubertas-BMI-Änderungen zu testen.",
+  "result": "Nach Mehrfachtestkorrektur blieben BMI-Assoziationen mit Citrat und Glukose nur bei Frauen signifikant. Bei Frauen modulierten Pubertas-BMI-Änderung und BMI-Polygenic-Risk-Score die Glukose- und Citrat-Assoziationen positiv bzw. negativ (Glukose p=2,0e-04, Citrat p=5,6e-04). Heritabilität variierte nach Geschlecht und Molekül (a²=0,00-0,76); bei Frauen waren BMI-Glukose- und BMI-Citrat-Assoziationen überwiegend genetisch (rA=0,28 und –0,43). Das zeigt biologische Geschlechtsspezifität im Glukosestoffwechsel bei Übergewicht.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43247926",
   "journal": "Front Public Health",
   "year": "2026",
