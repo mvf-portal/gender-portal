@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43262172",
+  "journal": "Scand J Med Sci Sports",
+  "year": "2027",
+  "author": "Lundberg TR et al.",
+  "pubdate": "Jan. 2027",
+  "added": "31.12.2026",
+  "doi": "10.1111/sms.70422",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Skandinavien, systematische Analyse mit stabilen Parametern über Populationen hinweg",
+  "title": "Geschlechterunterschiede in Sportleistung vor der Pubertät: Biologische Grundlagen des frühen Leistungsgaps",
+  "sum": "Systematische Übersicht zu Geschlechtsdifferenzen in Kraft, Schnelligkeit und Ausdauer bei Kindern vor der Pubertät und ihre biologischen Ursachen.",
+  "result": "Jungen zeigen bereits vor der Pubertät konsistent bessere Leistungen in Kraft, Schnelligkeit und Ausdauer. Diese Unterschiede korrelieren mit messbaren biologischen Differenzen in Körperzusammensetzung, Neuromuskularik und kardiorespiratorischer Physiologie, die vor dem Einsetzen männlicher Pubertät entstehen und teilweise pränatal entstehen. Die Befunde deuten darauf hin, dass biologische Faktoren wesentlich zum präpubertären Leistungsgap beitragen.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43228424",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Ku CW et al.",
+  "pubdate": "21.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1136/bmjopen-2026-123314",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "Singapur/Asien, aber mobil-gestützte Interventionsdesign und Gewichtsmessung übertragbar",
+  "title": "Gewichtsabnahme und Stoffwechselverbesserung durch mHealth-Intervention in Präkonzeptionsphase bei übergewichtigen Frauen",
+  "sum": "Evaluationsstudie zur HELMS-Intervention (mobil-gestützte Beratung, App, Zielmanagement) für 500 Frauen ab 21 Jahren mit BMI 25-40 kg/m² in Singapur während Familienplanungsphase, Folgung 1 Jahr bis Konzeption.",
+  "result": "Die Studie ist noch nicht abgeschlossen (Stand Oktober 2026). Aber sie folgt Mixed-Methods-Design (quantitativ + qualitativ) zur Messung von Nutzerzufriedenheit, Zielentwicklung und klinischen Outcomes (Ernährung, körperliche Aktivität) mit validierten Instrumenten. Besonderheit: erstmalig große Intervention speziell für Präkonzeptionsphase mit Geschlechtsfokus.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43200865",
+  "journal": "F1000Res",
+  "year": "2026",
+  "author": "Sriram S",
+  "pubdate": "04.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.12688/f1000research.184267.2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "SüdAsien (Indien/Sri Lanka), aber Lehre zu Hebammenkapazität und Systemdesign gegenüber Cash-Transfer-Fokus",
+  "title": "Entbindungsquote 90 % in Indien, aber Müttersterblichkeit fiel nicht proportional: Sri-Lanka-Modell zeigt Weg",
+  "sum": "Politikanalyse der Müttergesundheitsarchitekturen in Sri Lanka und Indien: Vergleich der Ergebnisse bei ähnlichen Gesundheitsbudgets und Erklärung durch Systemdesign.",
+  "result": "Indien: 2005 <40 % Entbindungen in Einrichtungen, 2019-21 ~90 %; Müttersterblichkeit fiel von 254 auf 88/100.000 (2021-23). Aber massive regionale Variation (Kerala 30, Odisha 153/100.000). Sri Lanka: MMR ~25/100.000, 3,7 % GDP Gesundheit (vs. Indiens 3,3 %), fast alle Frauen in Einrichtung. Unterschied: verbeamtete Hebammen pro Gebiet, kostenlose Betreuung seit 1952, zentralisierte Referralnetzwerke. Empfehlung für Indien: gebietsbezogene Hebammenhaftung, echte Kostenfreiheit, 24/7-Notfall-Referral, Qualitätskoppelung.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43200003",
+  "journal": "Int J Equity Health",
+  "year": "2026",
+  "author": "Stupplebeen DA et al.",
+  "pubdate": "28.09.2026",
+  "added": "16.12.2026",
+  "doi": "10.1186/s12939-026-03054-z",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "USA, aber intersektionales Analysemuster für Suchtepidemiologie übertragbar",
+  "title": "Intersektionale Diskriminierung verdoppelt Tabakkonsum: Rassen- und Orientierungseffekte addieren sich",
+  "sum": "Schnittmengenanalyse von Rassen-/ethnischer und sexueller Orientierungsdiskriminierung (Everyday Discrimination Scale) im Zusammenhang mit Rauchen und Vaping bei 10.332 erwachsenen Kaliforniern.",
+  "result": "Verschiedene Diskriminierungstypen zeigten unterschiedliche, aber positive Assoziationen mit Rauchen und Vaping. Adjusted Odds Ratios (aOR) für Rauchen versus keine Diskriminierung: sexuelle Orientierungsdiskriminierung allein (aOR 2,05; 95% CI 1,47-2,85); kombinierte Diskriminierung (aOR 1,26; 95% CI 1,10-1,45). Für Vaping: andere Diskriminierung (aOR 1,37; 95% CI 1,18-1,59), kombinierte nur (aOR 1,31; 95% CI 1,08-1,58).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43137963",
+  "journal": "JAMA Health Forum",
+  "year": "2026",
+  "author": "Kiang MV et al.",
+  "pubdate": "04.12.2026",
+  "added": "04.12.2026",
+  "doi": "10.1001/jamahealthforum.2026.4598",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, aber Geschlechteranalyse-Design und Suchtmedizin prinzipiell übernahmegeeignet",
+  "title": "Drogenüberdosis-Sterblichkeit sank 2023-2024 nur bei Schwarzen Amerikaner:innen deutlich, bei Weißen 2017-2023",
+  "sum": "Zerlegung der drei Zeiträume mit sinkender Opioiddosis-Sterblichkeit (2017-2018, 2022-2023, 2023-2024) nach Substanz und US-Bundesstaat, geschichtet nach Rasse/Ethnizität.",
+  "result": "2017-2018 und 2022-2023 sanken Raten nur bei Weißen (je -1,8 bis -2,6/100.000). 2023-2024 fielen Raten in allen 5 Gruppen, am steilsten bei Schwarzen (-14,3/100.000; 95% UI -15,4 bis -13,2). Fentanyl-Todesfälle machten 97 % der nationalen Ratenreduktion 2023-2024 aus. Im Jahr 2024 blieb die Sterberate bei Indigenous/Alaska Native Personen 86 % höher als bei Weißen.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "42951337",
+  "journal": "J Public Health (Oxf)",
+  "year": "2026",
+  "author": "Manjon A et al.",
+  "pubdate": "07.12.2026",
+  "added": "28.10.2026",
+  "doi": "10.1093/pubmed/fdag079",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien, vergleichbare Sozialversicherung und Datenverfügbarkeit",
+  "title": "Gesunde Lebenserwartung in Küstengebieten 1,5 Jahre niedriger nach Kontrolle für Deprivation",
+  "sum": "Analyse von 7264 Kleingebieten in England und Wales zur gesunden Lebenserwartung (HLE) an der Küste versus im Binnenland unter Kontrolle von Deprivation, Bildung und lokaler Wirtschaft.",
+  "result": "Küstengebiete zeigten signifikant niedrigere HLE als Binnenlandgebiete, besonders im Südosten und Osten. Nach Kontrolle für Deprivation und Sozialfaktoren blieb der Unterschied in am meisten benachteiligten Gebieten signifikant, verschwand aber weitgehend in wohlhabenderen Küstenregionen. Deprivation war stärkster Prädiktor: jede Depressionsdezile assoziiert mit 1,5 Jahren HLE-Reduktion.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43257855",
   "journal": "PLoS One",
   "year": "2026",
