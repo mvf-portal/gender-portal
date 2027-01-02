@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43263644",
+  "journal": "J Am Board Fam Med",
+  "year": "2026",
+  "author": "Baumann KM et al.",
+  "pubdate": "Dez. 2026",
+  "added": "31.12.2026",
+  "doi": "10.3122/jabfm.2025.250434R1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten; Gatekeeping-System nicht vergleichbar; Zeigt aber allgemeines Prinzip: Zugangsbarrieren hinter Unterschieden.",
+  "title": "Gebärmutterhalskrebs-Vorsorge: Regelmäßige Hausarztbetreuung gleicht Unterschiede nach Alter und sexueller Orientierung aus",
+  "sum": "Querschnittstudie mit US-Daten (2013–2023) zur Frage, warum lesbische, bisexuelle und ältere Frauen seltener zur Zervixkarzinom-Vorsorge gehen.",
+  "result": "Lesbische/bisexuelle Frauen hatten eine niedrigere Quote aktueller Vorsorgeuntersuchungen als heterosexuelle (OR: 0,71; 95% KI 0,60–0,84), ältere Frauen ebenfalls (OR: 0,67; 95% KI 0,61–0,73). Eine regelmäßige Hausarztbetreuung („usual place of care\") zeigte sich als starker Schutzmerkmal (OR: 1,94; 95% KI 1,76–2,14) und erklärte 65 % der Assoziation zwischen sexueller Orientierung und Screening-Rückgang. Die Erklärvariable ist der Zugang zur Versorgung, nicht die Biologie.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43245034",
+  "journal": "J Community Psychol",
+  "year": "2027",
+  "author": "Hu Z et al.",
+  "pubdate": "Jan. 2027",
+  "added": "28.12.2026",
+  "doi": "10.1002/jcop.70183",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Kulturelle Systeme nicht direkt auf Deutschland übertragbar; zeigt aber Prinzip: Geschlecht + Kontext.",
+  "title": "Psychisches Wohlbefinden von sexuellen und Geschlechtsminderheiten: Kulturelle Jahrestage ändern Auswirkung von Stigma",
+  "sum": "25-Tage-Erlebnis-Sampling-Studie mit 105 Angehörigen sexueller und Geschlechtsminderheiten in China, die misst, wie die Wahrnehmung von Stigma (Identitätsbewusstsein vor anderen) und kulturelle Zeiträume das alltägliche emotionale Wohlbefinden beeinflussen.",
+  "result": "Identitätsbewusstsein zeigte in linearen Modellen keine signifikante Assoziation mit Wohlbefinden; exploratorisch fand sich eine kurvilineare Beziehung: positive Affektivität war höchstens bei mittlerem (nicht extremem) Identitätsbewusstsein. Interpersonelle Konflikte korreliert robust mit schlechterem Wohlbefinden. Nach dem Neujahrsfest sank negative Affektivität, und der Zusammenhang zwischen Konflikt und negativer Affektivität schwächte ab (p<0,01). Der Faktor ist soziales Geschlecht + kulturelle Bedingung, nicht Biologie.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43231817",
+  "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+  "year": "2026",
+  "author": "Chwal J et al.",
+  "pubdate": "Juli 2026",
+  "added": "23.12.2026",
+  "doi": "10.1109/EMBC60369.2026.11837028",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": [],
+  "transfer": "Modellierungsgeometrie, nicht klinische Daten; biologischer Mechanismus universal gültig; Dosierungsempfehlung für Deutschland relevant, falls nicht bereits umgesetzt.",
+  "title": "Schlafmittel Zolpidem: Frauen haben 54 % höhere Arzneimittelexposition und brauchen halbe Dosis",
+  "sum": "Digitale Zwillinge-Modellierung mit pharmakokinetischen/pharmakodynamischen Simulationen (Monte Carlo, n=1.000) zur Frage, ob die 2013 von der US-FDA empfohlene Dosisreduktion von 10 auf 5 mg bei Frauen angemessen ist.",
+  "result": "Frauen zeigen 45 % höhere Gesamtexposition (AUC: 1,54-fach) und längere Zeit über Schwellendosis von 50 ng/mL (9,3 h vs. 6,6 h bei Männern). Beeinträchtigungsrisiko am Morgen: Frauen 78 %, Männer 30 %. Die Dosis 5 mg bei Frauen erzeugte Exposition vergleichbar mit 10 mg bei Männern (p=14 % vs. 30 % Risiko). Lebensmittel senkten Cmax um 25 %. Ursache: biologische Geschlechtsdifferenz in der Clearance (CLfemale=0,65·CLmale).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43194004",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Wang X et al.",
+  "pubdate": "26.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12889-026-29646-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China und USA; Strukturelle Mechanismen sehr unterschiedlich; illustriert Prinzip für Monitoring.",
+  "title": "Metabolische Erkrankungen und Suizidsterblichkeit: Wie strukturelle Ungleichheit das Risiko in China und USA unterschiedlich prägt",
+  "sum": "Ökologische Panel-Studie mit 31 chinesischen Provinzen und 50 US-Bundesstaaten (2010–2019) zur Frage, wie Einkommen, Verstädterung und Arbeitslosigkeit mit despair mortality (Suizid + Alkoholtodesfälle; zusätzlich Drogenüberdosen in USA) assoziiert sind; Geschlecht wird als Schichtungsfaktor untersucht.",
+  "result": "In China: Gini-Koeffizient (β=−0,22; p=0,001) und Urbanisierungsrate (β=0,18) waren stärkste Prädiktoren; keine Super-Additivität bei Übergewicht/Diabetes-Exposition (RERI=−0,09). In USA: Joint-Exposition zeigte positive additive Interaktion (RERI=0,25; 95% KI 0,12–0,38). ICC war ~0,76–0,78 in beiden Ländern, d.h. 75 % der Variation strukturell gebettet. Unterschiede sind systemisch, nicht biologisch.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43193968",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Pontes C et al.",
+  "pubdate": "26.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12889-026-29587-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA/Puerto Rico; Sozialversicherungssystem nicht vergleichbar; zeigt aber Schicheffekt: Geschlecht + Behinderung.",
+  "title": "Psychische Belastung bei trans Personen mit Behinderungen: COVID-19 verstärkt Versorgungsbarrieren",
+  "sum": "Querschnittstudie mit 2.013 trans und nicht-binären Erwachsenen (USA/Puerto Rico 2021–2022) zur Frage, ob Behinderung und Versorgungsbarrieren während COVID-19 schwere psychische Belastung (Kessler-6≥13) vorhersagen.",
+  "result": "30,3 % der Stichprobe hatte eine Behinderung. Behinderte Teilnehmende zeigten deutlich höhere Quote schwerer psychischer Belastung (76,6 %) gegenüber ohne Behinderung (47,2 %). Adjustierte Prävalenzrate (aPR)=2,29 (95% KI 1,64–3,20) ohne Versorgungsbarrieren; mit Barrieren aPR=1,25. Das heißt: Selbst Abbau von Zugangsbarrieren allein beseitigt nicht die psychische Belastung – zusätzliche Interventionen sind nötig.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43162385",
+  "journal": "Rev Med Suisse",
+  "year": "2026",
+  "author": "Blanc Moya R",
+  "pubdate": "09.12.2026",
+  "added": "10.12.2026",
+  "doi": "10.53738/REVMED.2026.22.987.48559",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweiz; vergleichbares Versicherungssystem, ähnliche Datenbasis wie D-A-CH-Region.",
+  "title": "HIV-Prävention bei Frauen und trans Männern: Bedarfsorientierte PrEP braucht geschlechtergerechte Dosierung",
+  "sum": "Expertenpapier der Schweizer Gesundheitsbehörde zur HIV-Prävention mit Tenofovir/Emtricitabin bei vaginaler Exposition; bewertet Evidenz für Dosierungsschemata je nach biologischem Geschlecht und Expositionsart.",
+  "result": "Das validierte 2-1-1-Schema (2 Tabletten vor, 1 täglich für 2 Tage nach Analverkehr) ist für rektale Exposition belegt. Für vaginale Exposition mit nativem Vaginaltrakt bleibt Tagesdosis Standard; Schweizer Leitlinie schlägt 2-7-Schema vor (2 vor Exposition, dann täglich bis 7 Tage nach letztem Kontakt), basierend auf Pharmakokinetik ohne direkter klinischer Validierung. Langwirkende inzidible PrEP könnte Adhärenzprobleme lösen. Die Erklärvariable ist Biologie (Pharmakokinetik) + Adhärenz.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43262172",
   "journal": "Scand J Med Sci Sports",
   "year": "2027",
